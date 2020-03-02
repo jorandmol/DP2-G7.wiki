@@ -50,104 +50,121 @@ Por lo general, el sistema cuenta con diferentes tipos de usuarios, como veterin
 |+ El veterinario registra una visita con pruebas realizadas y se genera automáticamente una factura de la misma con importe igual a precio base más pruebas realizadas más tipo de mascota.|
 |- El veterinario no realiza el registro de la visita por lo que no se genera ninguna factura de esta.|
 
-6. Añadir pruebas médicas al sistema
-Como auxiliar de clínica quiero registrar pruebas médicas para que puedan ser asignadas a la visita de una mascota.
-+ El auxiliar de clínica intenta registrar una prueba con todos los campos rellenos y el sistema permite el registro.
-- El auxiliar de clínica intenta registrar una prueba médica sin especificar el coste y el sistema no permite el registro.
+**6. Añadir pruebas médicas al sistema**
+|Como auxiliar de clínica quiero registrar pruebas médicas para que puedan ser asignadas a la visita de una mascota.|
+|-|
+|+ El auxiliar de clínica intenta registrar una prueba con todos los campos rellenos y el sistema permite el registro.|
+|- El auxiliar de clínica intenta registrar una prueba médica sin especificar el coste y el sistema no permite el registro.|
 
-7. Añadir tratamientos médicos a las visitas de una mascota
-Como veterinario quiero añadir tratamientos médicos a las visitas de una mascota para curar sus dolencias o problemas de salud.
-+ El veterinario intenta añadir un tratamiento médico con todos los campos rellenos y el sistema permite el registro.
-- El veterinario intenta añadir un tratamiento médico sin asignar ningún medicamento y el sistema no permite el registro.
+**7. Añadir tratamientos médicos a las visitas de una mascota**
+|Como veterinario quiero añadir tratamientos médicos a las visitas de una mascota para curar sus dolencias o problemas de salud.|
+|-|
+|+ El veterinario intenta añadir un tratamiento médico con todos los campos rellenos y el sistema permite el registro.|
+|- El veterinario intenta añadir un tratamiento médico sin asignar ningún medicamento y el sistema no permite el registro.|
 
-8. Añadir medicamentos al sistema
-Como auxiliar de clínica quiero registrar medicamentos en el sistema para que puedan asignarse a los distintos tratamientos que se apliquen.
-+ El auxiliar de clínica intenta registrar un medicamento con todos los campos rellenos y el sistema permite el registro.
-- El auxiliar de clínica intenta registrar un medicamento sin especificar el coste y el sistema no permite el registro.
-- El auxiliar de clínica intenta registrar un medicamento asignando cantidad igual a cero y el sistema no permite el registro.
+**8. Añadir medicamentos al sistema**
+|Como auxiliar de clínica quiero registrar medicamentos en el sistema para que puedan asignarse a los distintos tratamientos que se apliquen.|
+|-|
+|+ El auxiliar de clínica intenta registrar un medicamento con todos los campos rellenos y el sistema permite el registro.|
+|- El auxiliar de clínica intenta registrar un medicamento sin especificar el coste y el sistema no permite el registro.|
+|- El auxiliar de clínica intenta registrar un medicamento asignando cantidad igual a cero y el sistema no permite el registro.|
 
-9. Historial de visitas de mascota
-Como veterinario quiero obtener el historial de visitas, pruebas realizadas, tratamientos y medicinas que se han aplicado a una mascota durante el último año y poder filtrar por periodo de tiempo.
-+ El veterinario accede al historial de una mascota sin filtrar y obtiene la información relacionada con las visitas del último año.
-+ El veterinario accede al historial de una mascota y filtra por un periodo de fechas pasado y obtiene la información relacionada con las visitas realizadas dentro de ese periodo.
-- El veterinario accede al historial de una mascota y filtra por un periodo de fechas futura y no obtiene información alguna.
+**9. Historial de visitas de mascota**
+|Como veterinario quiero obtener el historial de visitas, pruebas realizadas, tratamientos y medicinas que se han aplicado a una mascota durante el último año y poder filtrar por periodo de tiempo.|
+|-|
+|+ El veterinario accede al historial de una mascota sin filtrar y obtiene la información relacionada con las visitas del último año.|
+|+ El veterinario accede al historial de una mascota y filtra por un periodo de fechas pasado y obtiene la información relacionada con las visitas realizadas dentro de ese periodo.|
+|- El veterinario accede al historial de una mascota y filtra por un periodo de fechas futura y no obtiene información alguna.|
 
-10. Solicitud de estancias de guardería
-Como cliente quiero solicitar estancias de guardería para mi mascota durante un periodo de tiempo para que sea atendida.
-+ El cliente solicita un periodo de tiempo futuro y disponible y es aceptada la petición de guardería.
-- El cliente solicita un periodo de tiempo futuro, pero no disponible, y el sistema rechaza la petición de guardería.
-- El cliente solicita un periodo de tiempo pasado y el sistema rechaza la petición de guardería.
+**10. Solicitud de estancias de guardería**
+|Como cliente quiero solicitar estancias de guardería para mi mascota durante un periodo de tiempo para que sea atendida.|
+|-|
+|+ El cliente solicita un periodo de tiempo futuro y disponible y es aceptada la petición de guardería.|
+|- El cliente solicita un periodo de tiempo futuro, pero no disponible, y el sistema rechaza la petición de guardería.|
+|- El cliente solicita un periodo de tiempo pasado y el sistema rechaza la petición de guardería.|
 
-11. Edición de solicitud de estancias de guardería
-Como cliente quiero poder modificar las estancias de guardería de mi mascota para que pueda darlas por finalizadas antes de lo previsto o ampliarlas.
-+ El cliente edita el periodo de tiempo de la solicitud por un nuevo periodo de tiempo futuro y disponible y aceptan los cambios.
-- El cliente edita el periodo de tiempo de la solicitud por un nuevo periodo de tiempo futuro, pero no disponible, y el sistema rechaza los cambios.
-- El cliente edita el periodo de tiempo de la solicitud por un nuevo periodo de tiempo pasado y el sistema rechaza los cambios.
-
- 
-12. Cancelación de solicitud de estancias de guardería
-Como cliente quiero poder cancelar las estancias de guardería de mi mascota hasta un máximo de dos días antes para notificar que no quiero realizar las reservas.
-+ El cliente cancela una solicitud antes de los dos días y el sistema lo permite y elimina la reserva.
-- El cliente rechaza una solicitud justo dos días antes y el sistema rechaza la cancelación.
-- El cliente rechaza una solicitud un día antes y el sistema rechaza la cancelación.
-
-13. Datos estadísticos de estancias
-Como auxiliar de clínica quiero obtener datos estadísticos de ocupación de la guardería de mascotas por mes para poder gestionar la disponibilidad de plazas de asistencia.
-+ El auxiliar de clínica accede a la vista de datos sobre estancia de mascotas y el sistema muestra los datos para el mes actual.
-+ El auxiliar de clínica accede a la vista de datos sobre estancia de mascotas para un mes anterior y el sistema muestra los datos del mes solicitado.
-- El auxiliar de clínica accede a la vista de datos sobre estancia de mascotas para un mes futuro y no obtiene dato alguno.
-
-14. Generar factura estancia
-Como auxiliar de clínica quiero que se autogenere una factura en función del tiempo que dure la estancia para que los clientes puedan conocer el precio de esta.
-+ El cliente registra la estancia de una mascota en un intervalo de tiempo futuro y disponible y el sistema genera una factura en función de los días de estancia de la mascota.
-+ El cliente cambia la estancia de la mascota a un periodo de tiempo futuro y disponible y el sistema reajusta la factura generada por la misma.
-- El cliente cancela la estancia de la mascota y el sistema elimina la factura que se había generado.
-
-15. Registro nuevo tipo mascota
-Como auxiliar de clínica quiero registrar nuevos tipos de mascotas en el sistema para que el sistema pueda almacenar un mayor número de especies animales.
-+ El auxiliar de clínica registra un nuevo tipo de mascota no repetido ni en blanco y el sistema lo añade al listado de tipos de mascotas disponibles.
-- El auxiliar de clínica registra un nuevo tipo de mascota en blanco y el sistema rechaza la petición.
-- El auxiliar de clínica registra un nuevo tipo de mascota duplicado y el sistema rechaza la petición.
-
-16. Editar estado factura
-Como auxiliar de clínica quiero cambiar el estado de una factura para gestionar la contabilidad de los pagos.
-+ El auxiliar de clínica edita el estado de una factura no pagada y el sistema registra el cambio.
-- El auxiliar de clínica edita el estado de una factura pagada y el sistema rechaza el cambio.
+**11. Edición de solicitud de estancias de guardería**
+|Como cliente quiero poder modificar las estancias de guardería de mi mascota para que pueda darlas por finalizadas antes de lo previsto o ampliarlas.|
+|-|
+|+ El cliente edita el periodo de tiempo de la solicitud por un nuevo periodo de tiempo futuro y disponible y aceptan los cambios.|
+|- El cliente edita el periodo de tiempo de la solicitud por un nuevo periodo de tiempo futuro, pero no disponible, y el sistema rechaza los cambios.|
+|- El cliente edita el periodo de tiempo de la solicitud por un nuevo periodo de tiempo pasado y el sistema rechaza los cambios.|
 
  
-17. Añadir banners publicitarios
-Como auxiliar de clínica quiero poder añadir banners publicitarios en la página principal del sistema para obtener mayores beneficios.
-+ El auxiliar de clínica intenta añadir un banner publicitario insertando todos los campos necesarios y el banner se añade correctamente.
-- El auxiliar de clínica intenta añadir un banner publicitario sin especificar la url de la imagen y el sistema no se lo permite. 
-- El auxiliar de clínica intenta añadir un banner publicitario sin especificar la url de la empresa con la que se colabora y el sistema no se lo permite. 
+**12. Cancelación de solicitud de estancias de guardería**
+|Como cliente quiero poder cancelar las estancias de guardería de mi mascota hasta un máximo de dos días antes para notificar que no quiero realizar las reservas.|
+|-|
+|+ El cliente cancela una solicitud antes de los dos días y el sistema lo permite y elimina la reserva.|
+|- El cliente rechaza una solicitud justo dos días antes y el sistema rechaza la cancelación.|
+|- El cliente rechaza una solicitud un día antes y el sistema rechaza la cancelación.|
 
-18. Eliminar banners publicitarios
-Como auxiliar de clínica quiero poder eliminar banners publicitarios del sistema para finalizar la colaboración con una empresa.
-+ El auxiliar de clínica solicita eliminar un banner publicitario y el banner se elimina correctamente.
-- El auxiliar de clínica trata de eliminar un banner que no ha expirado (la fecha de fin de colaboración es posterior a la actual), por lo que no puede borrarlo.
+**13. Datos estadísticos de estancias**
+|Como auxiliar de clínica quiero obtener datos estadísticos de ocupación de la guardería de mascotas por mes para poder gestionar la disponibilidad de plazas de asistencia.|
+|-|
+|+ El auxiliar de clínica accede a la vista de datos sobre estancia de mascotas y el sistema muestra los datos para el mes actual.|
+|+ El auxiliar de clínica accede a la vista de datos sobre estancia de mascotas para un mes anterior y el sistema muestra los datos del mes solicitado.|
+|- El auxiliar de clínica accede a la vista de datos sobre estancia de mascotas para un mes futuro y no obtiene dato alguno.|
 
-19. Historial de facturación de mascotas
-Como cliente quiero poder ver el historial de facturación de cada una de mis mascotas y tener la opción de filtrarlo por año para poder llevar un control exhaustivo de los pagos realizados.
-+ El cliente solicita visualizar el historial de facturación de una de sus mascotas sin filtrado y obtiene todas las facturas asociadas a esa mascota.
-+ El cliente solicita visualizar el historial de facturación de una de sus mascotas filtrando por un año concreto y obtiene todas las facturas asociadas a esa mascota durante ese año.
-- El cliente solicita visualizar el historial de facturación de una de sus mascotas filtrando por un año en el que la mascota no estaba registrada y obtiene un historial vacío.
+**14. Generar factura estancia**
+|Como auxiliar de clínica quiero que se autogenere una factura en función del tiempo que dure la estancia para que los clientes puedan conocer el precio de esta.|
+|-|
+|+ El cliente registra la estancia de una mascota en un intervalo de tiempo futuro y disponible y el sistema genera una factura en función de los días de estancia de la mascota.|
+|+ El cliente cambia la estancia de la mascota a un periodo de tiempo futuro y disponible y el sistema reajusta la factura generada por la misma.|
+|- El cliente cancela la estancia de la mascota y el sistema elimina la factura que se había generado.|
 
-20. Historial de facturación de clientes
-Como auxiliar de clínica quiero poder ver un historial de las facturas de los clientes y tener la opción de filtrarlo por año y/o cliente para conocer los datos económicos de la clínica.
-+ El auxiliar de clínica solicita visualizar el historial de facturas de un cliente concreto y obtiene un historial con todas las facturas asociadas a dicho cliente hasta la fecha actual.
-+ El auxiliar de clínica solicita visualizar el historial de facturas durante un año concreto y obtiene un historial con todas las facturas registradas durante ese año.
-+ El auxiliar de clínica solicita visualizar el historial de facturas de un cliente determinado durante un año concreto y obtiene un historial con todas las facturas asociadas a dicho cliente registradas durante ese año.
-- El auxiliar de clínica solicita visualizar el historial de facturas de un cliente determinado filtrando por un año en el que el cliente no estaba registrado y obtiene un historial vacío.
+**15. Registro nuevo tipo mascota**
+|Como auxiliar de clínica quiero registrar nuevos tipos de mascotas en el sistema para que el sistema pueda almacenar un mayor número de especies animales.|
+|-|
+|+ El auxiliar de clínica registra un nuevo tipo de mascota no repetido ni en blanco y el sistema lo añade al listado de tipos de mascotas disponibles.|
+|- El auxiliar de clínica registra un nuevo tipo de mascota en blanco y el sistema rechaza la petición.|
+|- El auxiliar de clínica registra un nuevo tipo de mascota duplicado y el sistema rechaza la petición.|
+
+**16. Editar estado factura**
+|Como auxiliar de clínica quiero cambiar el estado de una factura para gestionar la contabilidad de los pagos.|
+|-|
+|+ El auxiliar de clínica edita el estado de una factura no pagada y el sistema registra el cambio.|
+|- El auxiliar de clínica edita el estado de una factura pagada y el sistema rechaza el cambio.|
 
  
-21. Añadir nuevo veterinario
-Como auxiliar de clínica quiero poder añadir un nuevo veterinario en el sistema para poder ampliar la plantilla de trabajadores en caso de que fuese necesario.
-+ El auxiliar de clínica intenta añadir un nuevo veterinario insertando todos los campos necesarios y el veterinario se añade correctamente.
-+ El auxiliar de clínica intenta añadir un nuevo veterinario insertando todos los campos necesarios menos la especialización y el veterinario se añade correctamente.
-- El auxiliar de clínica intenta añadir un nuevo veterinario dejando algún campo vacío sin contar la especialización y el sistema rechaza la creación.
+**17. Añadir banners publicitarios**
+|Como auxiliar de clínica quiero poder añadir banners publicitarios en la página principal del sistema para obtener mayores beneficios.|
+|-|
+|+ El auxiliar de clínica intenta añadir un banner publicitario insertando todos los campos necesarios y el banner se añade correctamente.|
+|- El auxiliar de clínica intenta añadir un banner publicitario sin especificar la url de la imagen y el sistema no se lo permite.|
+|- El auxiliar de clínica intenta añadir un banner publicitario sin especificar la url de la empresa con la que se colabora y el sistema no se lo permite.|
 
-22. Editar veterinario
-Como auxiliar de clínica quiero poder editar un veterinario en el sistema para poder cambiar su especialización en caso de que fuese necesario.
-+ El auxiliar de clínica intenta cambiar la especialización de un veterinario y el sistema cambia la especialización.
-- El auxiliar de clínica intenta cambiar la especialización de un veterinario que ya posea una por otra vacía y el sistema rechaza el cambio.
+**18. Eliminar banners publicitarios**
+|Como auxiliar de clínica quiero poder eliminar banners publicitarios del sistema para finalizar la colaboración con una empresa.|
+|-|
+|+ El auxiliar de clínica solicita eliminar un banner publicitario y el banner se elimina correctamente.|
+|- El auxiliar de clínica trata de eliminar un banner que no ha expirado (la fecha de fin de colaboración es posterior a la actual), por lo que no puede borrarlo.|
+
+**19. Historial de facturación de mascotas**
+|Como cliente quiero poder ver el historial de facturación de cada una de mis mascotas y tener la opción de filtrarlo por año para poder llevar un control exhaustivo de los pagos realizados.|
+|-|
+|+ El cliente solicita visualizar el historial de facturación de una de sus mascotas sin filtrado y obtiene todas las facturas asociadas a esa mascota.|
+|+ El cliente solicita visualizar el historial de facturación de una de sus mascotas filtrando por un año concreto y obtiene todas las facturas asociadas a esa mascota durante ese año.|
+|- El cliente solicita visualizar el historial de facturación de una de sus mascotas filtrando por un año en el que la mascota no estaba registrada y obtiene un historial vacío.|
+
+**20. Historial de facturación de clientes**
+|Como auxiliar de clínica quiero poder ver un historial de las facturas de los clientes y tener la opción de filtrarlo por año y/o cliente para conocer los datos económicos de la clínica.|
+|-|
+|+ El auxiliar de clínica solicita visualizar el historial de facturas de un cliente concreto y obtiene un historial con todas las facturas asociadas a dicho cliente hasta la fecha actual.|
+|+ El auxiliar de clínica solicita visualizar el historial de facturas durante un año concreto y obtiene un historial con todas las facturas registradas durante ese año.|
+|+ El auxiliar de clínica solicita visualizar el historial de facturas de un cliente determinado durante un año concreto y obtiene un historial con todas las facturas asociadas a dicho cliente registradas durante ese año.|
+|- El auxiliar de clínica solicita visualizar el historial de facturas de un cliente determinado filtrando por un año en el que el cliente no estaba registrado y obtiene un historial vacío.|
+
+ 
+**21. Añadir nuevo veterinario**
+|Como auxiliar de clínica quiero poder añadir un nuevo veterinario en el sistema para poder ampliar la plantilla de trabajadores en caso de que fuese necesario.|
+|-|
+|+ El auxiliar de clínica intenta añadir un nuevo veterinario insertando todos los campos necesarios y el veterinario se añade correctamente.|
+|+ El auxiliar de clínica intenta añadir un nuevo veterinario insertando todos los campos necesarios menos la especialización y el veterinario se añade correctamente.|
+|- El auxiliar de clínica intenta añadir un nuevo veterinario dejando algún campo vacío sin contar la especialización y el sistema rechaza la creación.|
+
+**22. Editar veterinario**
+|Como auxiliar de clínica quiero poder editar un veterinario en el sistema para poder cambiar su especialización en caso de que fuese necesario.|
+|-|
+|+ El auxiliar de clínica intenta cambiar la especialización de un veterinario y el sistema cambia la especialización.|
+|- El auxiliar de clínica intenta cambiar la especialización de un veterinario que ya posea una por otra vacía y el sistema rechaza el cambio.|
 
