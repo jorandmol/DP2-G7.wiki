@@ -154,7 +154,6 @@ Por lo general, el sistema cuenta con diferentes tipos de usuarios, como veterin
 |+ El auxiliar de clínica solicita visualizar el historial de facturas de un cliente determinado durante un año concreto y obtiene un historial con todas las facturas asociadas a dicho cliente registradas durante ese año.|
 |- El auxiliar de clínica solicita visualizar el historial de facturas de un cliente determinado filtrando por un año en el que el cliente no estaba registrado y obtiene un historial vacío.|
 
- 
 **21. Añadir nuevo veterinario**
 |Como auxiliar de clínica quiero poder añadir un nuevo veterinario en el sistema para poder ampliar la plantilla de trabajadores en caso de que fuese necesario.|
 |-|
