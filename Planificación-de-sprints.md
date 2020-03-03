@@ -1,4 +1,4 @@
-# **Sprint 2**
+## **Sprint 2**
 ### _Pareja 1 (Alejandro y Mario)_ 
 
 1. Concertar una cita
