@@ -43,12 +43,13 @@ Por lo general, el sistema cuenta con diferentes tipos de usuarios, como veterin
 |+ El cliente visita la información relativa a su mascota y obtiene un listado ordenado por fechas (de la más reciente a la más antigua) de los tratamientos prescritos a su mascota, incluyendo el listado de los medicamentos.|
 |- El cliente visita la información relativa a su mascota y busca los tratamientos prescritos en un año en el que la mascota no estaba registrada, por lo que no visualiza el listado.|
 
-**5. Generar factura de una visita**
-|Como auxiliar de clínica quiero que se autogenere una factura al registrar una visita, en la que el importe dependa de un precio base, tipo de mascota y pruebas realizadas para que los clientes puedan conocer el precio de la visita.|
+**5. Añadir facturas de citas y visitas**
+|Como auxiliar de clínica quiero añadir una factura al registrar una visita o una cita, en la que el importe dependa de un precio base por tipo de mascota, de las pruebas realizadas (en el caso de las visitas) y del número de días que permanece en la clínica (para las estancias) para que los clientes puedan conocer el precio de la visita.|
 |-|
-|+ El veterinario registra una visita sin pruebas realizadas y se genera automáticamente una factura de la misma con importe igual a precio base más tipo de mascota.|
-|+ El veterinario registra una visita con pruebas realizadas y se genera automáticamente una factura de la misma con importe igual a precio base más pruebas realizadas más tipo de mascota.|
-|- El veterinario no realiza el registro de la visita por lo que no se genera ninguna factura de esta.|
+|+ El veterinario registra una visita sin pruebas realizadas y el auxiliar crea una factura de la misma con importe igual al precio base por tipo de mascota.|
+|+ El veterinario registra una visita con pruebas realizadas y el auxiliar crea una factura de la misma con importe igual al precio base por tipo de mascota más las pruebas realizadas.|
+|+ El auxiliar registra una cita de varios días y crea una factura de la misma con importe igual al precio base por tipo de mascota más las pruebas realizadas.|
+|- El auxiliar no registra el tipo de mascota de la visita o de la cita por lo que no se genera ninguna factura de esta.|
 
 **6. Añadir pruebas médicas al sistema**
 |Como auxiliar de clínica quiero registrar pruebas médicas para que puedan ser asignadas a la visita de una mascota.|
@@ -56,8 +57,8 @@ Por lo general, el sistema cuenta con diferentes tipos de usuarios, como veterin
 |+ El auxiliar de clínica intenta registrar una prueba con todos los campos rellenos y el sistema permite el registro.|
 |- El auxiliar de clínica intenta registrar una prueba médica sin especificar el coste y el sistema no permite el registro.|
 
-**7. Añadir tratamientos médicos a las visitas de una mascota**
-|Como veterinario quiero añadir tratamientos médicos a las visitas de una mascota para curar sus dolencias o problemas de salud.|
+**7. Añadir tratamientos médicos a una mascota**
+|Como veterinario quiero añadir tratamientos médicos a una mascota para curar sus dolencias o problemas de salud.|
 |-|
 |+ El veterinario intenta añadir un tratamiento médico con todos los campos rellenos y el sistema permite el registro.|
 |- El veterinario intenta añadir un tratamiento médico sin asignar ningún medicamento y el sistema no permite el registro.|
@@ -90,7 +91,6 @@ Por lo general, el sistema cuenta con diferentes tipos de usuarios, como veterin
 |- El cliente edita el periodo de tiempo de la solicitud por un nuevo periodo de tiempo futuro, pero no disponible, y el sistema rechaza los cambios.|
 |- El cliente edita el periodo de tiempo de la solicitud por un nuevo periodo de tiempo pasado y el sistema rechaza los cambios.|
 
- 
 **12. Cancelación de solicitud de estancias de guardería**
 |Como cliente quiero poder cancelar las estancias de guardería de mi mascota hasta un máximo de dos días antes para notificar que no quiero realizar las reservas.|
 |-|
@@ -105,12 +105,12 @@ Por lo general, el sistema cuenta con diferentes tipos de usuarios, como veterin
 |+ El auxiliar de clínica accede a la vista de datos sobre estancia de mascotas para un mes anterior y el sistema muestra los datos del mes solicitado.|
 |- El auxiliar de clínica accede a la vista de datos sobre estancia de mascotas para un mes futuro y no obtiene dato alguno.|
 
-**14. Generar factura estancia**
-|Como auxiliar de clínica quiero que se autogenere una factura en función del tiempo que dure la estancia para que los clientes puedan conocer el precio de esta.|
+**14. Confirmar o cancelar una estancia**
+|Como auxiliar de clínica quiero poder confirmar o cancelar una solicitud de estancia de mascota realizada por el cliente para mantener un control de las mascotas que permanecen en las instalaciones.|
 |-|
-|+ El cliente registra la estancia de una mascota en un intervalo de tiempo futuro y disponible y el sistema genera una factura en función de los días de estancia de la mascota.|
-|+ El cliente cambia la estancia de la mascota a un periodo de tiempo futuro y disponible y el sistema reajusta la factura generada por la misma.|
-|- El cliente cancela la estancia de la mascota y el sistema elimina la factura que se había generado.|
+|+ El cliente registra una petición de estancia en la clínica para su mascota y el auxiliar confirma la estancia.|
+|+ El cliente registra una petición de estancia en la clínica para su mascota y el auxiliar rechaza la estancia.|
+|- El auxiliar de clínica no cambia el estado de la estancia por lo que se mantiene pendiente.|
 
 **15. Registro nuevo tipo mascota**
 |Como auxiliar de clínica quiero registrar nuevos tipos de mascotas en el sistema para que el sistema pueda almacenar un mayor número de especies animales.|
