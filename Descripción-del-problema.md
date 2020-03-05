@@ -43,13 +43,13 @@ Por lo general, el sistema cuenta con diferentes tipos de usuarios, como veterin
 |+ El cliente visita la información relativa a su mascota y obtiene un listado ordenado por fechas (de la más reciente a la más antigua) de los tratamientos prescritos a su mascota, incluyendo el listado de los medicamentos.|
 |- El cliente visita la información relativa a su mascota y busca los tratamientos prescritos en un año en el que la mascota no estaba registrada, por lo que no visualiza el listado.|
 
-**5. Añadir facturas de citas y visitas**
-|Como auxiliar de clínica quiero añadir una factura al registrar una visita o una cita, en la que el importe dependa de un precio base por tipo de mascota, de las pruebas realizadas (en el caso de las visitas) y del número de días que permanece en la clínica (para las estancias) para que los clientes puedan conocer el precio de la visita.|
+**5. Añadir facturas de estancias y visitas**
+|Como auxiliar de clínica quiero añadir una factura al registrar una visita o una estancia, en la que el importe dependa de un precio base por tipo de mascota, de las pruebas realizadas (en el caso de las visitas) y del número de días que permanece en la clínica (para las estancias) para que los clientes puedan conocer el precio de la visita.|
 |-|
 |+ El veterinario registra una visita sin pruebas realizadas y el auxiliar crea una factura de la misma con importe igual al precio base por tipo de mascota.|
 |+ El veterinario registra una visita con pruebas realizadas y el auxiliar crea una factura de la misma con importe igual al precio base por tipo de mascota más las pruebas realizadas.|
-|+ El auxiliar registra una cita de varios días y crea una factura de la misma con importe igual al precio base por tipo de mascota más las pruebas realizadas.|
-|- El auxiliar no registra el tipo de mascota de la visita o de la cita por lo que no se genera ninguna factura de esta.|
+|+ El auxiliar registra una estancia de 5 días y crea una factura de la misma con importe igual al precio base por tipo de mascota más el coste de esos 5 días.|
+|- El auxiliar no registra el tipo de mascota de la visita o de la estancia por lo que no se genera ninguna factura de esta.|
 
 **6. Añadir pruebas médicas al sistema**
 |Como auxiliar de clínica quiero registrar pruebas médicas para que puedan ser asignadas a la visita de una mascota.|
