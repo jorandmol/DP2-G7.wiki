@@ -78,25 +78,24 @@ Por lo general, el sistema cuenta con diferentes tipos de usuarios, como veterin
 |- El veterinario accede al historial de una mascota y filtra por un periodo de fechas futura y no obtiene información alguna.|
 
 **10. Solicitud de estancias de guardería**
-|Como cliente quiero solicitar estancias de guardería para mi mascota durante un periodo de tiempo para que sea atendida.|
+|Como auxiliar de clínica quiero añadir estancias de guardería para las mascotas de un cliente durante un periodo de tiempo para que sea atendida y tener un control de estas.|
 |-|
-|+ El cliente solicita un periodo de tiempo futuro y disponible y es aceptada la petición de guardería.|
-|- El cliente solicita un periodo de tiempo futuro, pero no disponible, y el sistema rechaza la petición de guardería.|
-|- El cliente solicita un periodo de tiempo pasado y el sistema rechaza la petición de guardería.|
+|+ Se solicita un periodo de tiempo futuro y disponible y es aceptada la petición de guardería.|
+|- Se solicita un periodo de tiempo futuro, pero no disponible, y el sistema rechaza la petición de guardería.|
+|- Se solicita un periodo de tiempo pasado y el sistema rechaza la petición de guardería.|
 
 **11. Edición de solicitud de estancias de guardería**
-|Como cliente quiero poder modificar las estancias de guardería de mi mascota para que pueda darlas por finalizadas antes de lo previsto o ampliarlas.|
+|Como auxiliar de clínica quiero poder modificar las estancias de guardería de las mascotas para que pueda darlas por finalizadas antes de lo previsto o ampliarlas.|
 |-|
-|+ El cliente edita el periodo de tiempo de la solicitud por un nuevo periodo de tiempo futuro y disponible y aceptan los cambios.|
-|- El cliente edita el periodo de tiempo de la solicitud por un nuevo periodo de tiempo futuro, pero no disponible, y el sistema rechaza los cambios.|
-|- El cliente edita el periodo de tiempo de la solicitud por un nuevo periodo de tiempo pasado y el sistema rechaza los cambios.|
+|+ Se edita el periodo de tiempo de la solicitud por un nuevo periodo de tiempo futuro y disponible y aceptan los cambios.|
+|- Se edita el periodo de tiempo de la solicitud por un nuevo periodo de tiempo futuro, pero no disponible, y el sistema rechaza los cambios.|
+|- Se edita el periodo de tiempo de la solicitud por un nuevo periodo de tiempo pasado y el sistema rechaza los cambios.|
 
 **12. Cancelación de solicitud de estancias de guardería**
-|Como cliente quiero poder cancelar las estancias de guardería de mi mascota hasta un máximo de dos días antes para notificar que no quiero realizar las reservas.|
+|Como auxiliar de clínica quiero poder cancelar las estancias de guardería de las mascotas para notificar que se van a realizar las reservas.|
 |-|
-|+ El cliente cancela una solicitud antes de los dos días y el sistema lo permite y elimina la reserva.|
-|- El cliente rechaza una solicitud justo dos días antes y el sistema rechaza la cancelación.|
-|- El cliente rechaza una solicitud un día antes y el sistema rechaza la cancelación.|
+|+ Se cancela una solicitud y el sistema lo permite y elimina la reserva.|
+|- Se cancela una solicitud sin datos de fecha por lo que el sistema rechaza la cancelación.|
 
 **13. Datos estadísticos de estancias**
 |Como auxiliar de clínica quiero obtener datos estadísticos de ocupación de la guardería de mascotas por mes para poder gestionar la disponibilidad de plazas de asistencia.|
