@@ -41,7 +41,7 @@ Por lo general, el sistema cuenta con diferentes tipos de usuarios, como veterin
 |Como cliente quiero poder visualizar una lista ordenada por fecha de prescripción de los tratamientos médicos de mi mascota y sus respectivos medicamentos en un periodo de un año para llevar un control sobre estos y tener conocimiento del historial clínico de mi mascota.|
 |-|
 |+ El cliente visita la información relativa a su mascota y obtiene un listado ordenado por fechas (de la más reciente a la más antigua) de los tratamientos prescritos a su mascota, incluyendo el listado de los medicamentos.|
-|- El cliente visita la información relativa a su mascota y busca un tratamientos que ha prescrito, por lo que no visualiza el listado.|
+|- El cliente visita la información relativa a su mascota y busca un tratamiento que ha prescrito, por lo que no visualiza el listado.|
 
 **5. Añadir facturas de estancias y visitas**
 |Como auxiliar de clínica quiero añadir una factura al registrar una visita o una estancia, en la que el importe dependa de un precio base por tipo de mascota, de las pruebas realizadas (en el caso de las visitas) y del número de días que permanece en la clínica (para las estancias) para que los clientes puedan conocer el precio de la visita.|
