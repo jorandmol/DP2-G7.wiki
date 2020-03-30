@@ -5,7 +5,6 @@
 2. Cancelar una cita
 3. Cambiar la fecha de una cita
 4. Listar los tratamientos de mi mascota
-6. Añadir pruebas médicas al sistema
 
 ### _Pareja 2 (Fernando y Jorge)_
 
@@ -25,6 +24,7 @@
 ## **Sprint 3**
 
 5. Generar factura de una visita
+6. Añadir pruebas médicas al sistema
 14. Generar factura estancia
 19. Historial de facturación de mascotas
 20. Historial de facturación de clientes
