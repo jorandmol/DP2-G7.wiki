@@ -18,30 +18,29 @@ Por lo general, el sistema cuenta con diferentes tipos de usuarios, como veterin
 ## Historias de usuario
 
 **1. Concertar una cita**
-|Como cliente quiero solicitar citas para mi mascota en un determinado día y hora para acudir a una consulta veterinaria.|
+|Como cliente quiero solicitar citas para mi mascota en un determinado día para acudir a una consulta veterinaria.|
 |-|
-|+ El cliente selecciona una fecha disponible y dentro del horario de la clínica y él/ella acude a la clínica con su mascota para ser atendido dicho día, a la hora determinada.|
-|- El cliente selecciona un día y una hora fuera del horario de visitas, por lo que no puede ser recibido por un veterinario en esa fecha.|
-|- El cliente selecciona un día y una hora en la que todos los veterinarios están ocupados, por lo que no podrá realizar la visita en la fecha introducida.|
+|+ El cliente selecciona una fecha y un veterinario/a disponible y él/ella acude a la clínica con su mascota para ser atendido dicho día.|
+|- El cliente selecciona un veterinario que tiene 6 citas concertadas para ese día, por lo que no puede ser recibido por ese veterinario en esa fecha.|
 
 **2. Cancelar una cita**
-|Como cliente quiero poder cancelar citas, hasta dos días antes de la fecha de la visita, que se hayan concertado para mi mascota en un determinado día y hora para no asistir a ellas porque haya surgido un impedimento o ya no sea necesaria.|
+|Como cliente quiero poder cancelar citas, hasta dos días antes de la fecha de la visita, que se hayan concertado para mi mascota en un determinado día para no asistir a ellas porque haya surgido un impedimento o ya no sea necesaria.|
 |-|
 |+ El cliente, antes de los dos días anteriores a la fecha, cancela la cita, por lo que hace saber a la clínica que no va a acudir a la clínica y libera la consulta para otro usuario.|
-|- El cliente cancela la cita un día antes de que tenga lugar la visita, por lo que debe pagar la factura correspondiente al precio base de la visita al veterinario.|
+|- El cliente intenta cancelar la cita un día antes de que tenga lugar la visita, por lo que no se le permite y debe abonar la factura.|
 
 **3. Cambiar la fecha de una cita**
 |Como cliente quiero poder cambiar las fechas de mis citas concertadas, hasta dos días antes de la fecha de la visita, para reaccionar a cualquier imprevisto.|
 |-|
-|+ El cliente, antes de los dos días anteriores a la fecha, cambia el día y la hora de la cita (siempre y cuando esté disponible), por lo que hace saber a la clínica que va a acudir a la clínica en otra fecha.|
-|- El cliente trata de adelantar o atrasar la fecha de la cita a un momento no disponible, por lo que no puede cambiar la fecha y debe acudir el día que determino anteriormente.|
-|- El cliente trata de atrasar la fecha de la cita cuando quedan menos de dos días para la visita, por lo que no puede modificar la fecha y debe de asistir el día y hora anteriormente determinados.|
+|+ El cliente, antes de los dos días anteriores a la fecha, cambia el día de la cita (siempre y cuando esté disponible), por lo que hace saber a la clínica que va a acudir en otra fecha y libera esa fecha para otro usuario.|
+|- El cliente trata de adelantar o atrasar la fecha de la cita a un momento no disponible, por lo que no puede cambiar la fecha y debe acudir el día que determinó anteriormente.|
+|- El cliente trata de atrasar la fecha de la cita cuando quedan menos de dos días para la visita, por lo que no puede modificar la fecha y debe de asistir el día anteriormente determinado.|
 
 **4. Listar los tratamientos de mi mascota**
-|Como cliente quiero poder visualizar una lista ordenada por fecha de prescripción de los tratamientos médicos de mi mascota y sus respectivos medicamentos en un periodo de un año para llevar un control sobre estos y tener conocimiento del historial clínico de mi mascota.|
+|Como cliente quiero poder visualizar una lista ordenada por fecha de prescripción de los tratamientos médicos de mi mascota y sus respectivos medicamentos para llevar un control sobre estos y tener conocimiento del historial clínico de mi mascota.|
 |-|
 |+ El cliente visita la información relativa a su mascota y obtiene un listado ordenado por fechas (de la más reciente a la más antigua) de los tratamientos prescritos a su mascota, incluyendo el listado de los medicamentos.|
-|- El cliente visita la información relativa a su mascota y busca un tratamiento que ha prescrito, por lo que no visualiza el listado.|
+|- El cliente visita la información relativa a su mascota y busca un tratamiento que ha finalizado, por lo que no visualiza en el listado.|
 
 **5. Añadir facturas de estancias y visitas**
 |Como auxiliar de clínica quiero añadir una factura al registrar una visita o una estancia, en la que el importe dependa de un precio base por tipo de mascota, de las pruebas realizadas (en el caso de las visitas) y del número de días que permanece en la clínica (para las estancias) para que los clientes puedan conocer el precio de la visita.|
