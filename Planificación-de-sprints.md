@@ -10,27 +10,27 @@
 
 8. Añadir medicamentos al sistema
 10. Solicitud de estancias de guardería
-12. Cancelación de solicitud de estancias de guardería
+11. Cancelación de solicitud de estancias de guardería
 15. Registro nuevo tipo mascota
 
 ### _Pareja 3 (Elena y Juan Carlos)_
-17. Añadir banners publicitarios
-18. Eliminar banners publicitarios
-21. Añadir nuevo veterinario
-22. Editar veterinario
+16. Añadir banners publicitarios
+17. Eliminar banners publicitarios
+20. Añadir nuevo veterinario
+21. Editar veterinario
 
 ## **Sprint 3**
 
 5. Generar factura de una visita
 6. Añadir pruebas médicas al sistema
-11. Edición de solicitud de estancias de guardería
-14. Generar factura estancia
-16. Editar estado factura
-19. Historial de facturación de mascotas
-20. Historial de facturación de clientes
+14. Edición de solicitud de estancias de guardería
+13. Generar factura estancia
+15. Editar estado factura
+18. Historial de facturación de mascotas
+19. Historial de facturación de clientes
 
 ## **Sprint 4**
 
 7. Añadir tratamientos médicos a las visitas de una mascota
 9. Historial de visitas de mascota
-13. Datos estadísticos de estancias
+12. Datos estadísticos de estancias
