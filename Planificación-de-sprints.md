@@ -14,7 +14,6 @@
 15. Registro nuevo tipo mascota
 
 ### _Pareja 3 (Elena y Juan Carlos)_
-16. Editar estado factura
 17. Añadir banners publicitarios
 18. Eliminar banners publicitarios
 21. Añadir nuevo veterinario
@@ -26,6 +25,7 @@
 6. Añadir pruebas médicas al sistema
 11. Edición de solicitud de estancias de guardería
 14. Generar factura estancia
+16. Editar estado factura
 19. Historial de facturación de mascotas
 20. Historial de facturación de clientes
 
