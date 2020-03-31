@@ -156,12 +156,11 @@ Por lo general, el sistema cuenta con diferentes tipos de usuarios, como veterin
 |Como auxiliar de clínica quiero poder añadir un nuevo veterinario en el sistema para poder ampliar la plantilla de trabajadores en caso de que fuese necesario.|
 |-|
 |+ El auxiliar de clínica intenta añadir un nuevo veterinario insertando todos los campos necesarios y el veterinario se añade correctamente.|
-|+ El auxiliar de clínica intenta añadir un nuevo veterinario insertando todos los campos necesarios menos la especialización y el veterinario se añade correctamente.|
 |- El auxiliar de clínica intenta añadir un nuevo veterinario dejando algún campo vacío sin contar la especialización y el sistema rechaza la creación.|
 
 **22. Editar veterinario**
 |Como auxiliar de clínica quiero poder editar un veterinario en el sistema para poder cambiar su especialización en caso de que fuese necesario.|
 |-|
-|+ El auxiliar de clínica intenta cambiar la especialización de un veterinario y el sistema cambia la especialización.|
-|- El auxiliar de clínica intenta cambiar la especialización de un veterinario que ya posea una por otra vacía y el sistema rechaza el cambio.|
+|+ El auxiliar de clínica intenta editar un veterinario insertando todos los campos necesarios y el veterinario se actualiza correctamente.|
+|- El auxiliar de clínica intenta editar un veterinario dejando algún campo vacío sin contar la especialización y el sistema rechaza la edición.|
 
