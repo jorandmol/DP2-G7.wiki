@@ -10,7 +10,6 @@
 
 8. Añadir medicamentos al sistema
 10. Solicitud de estancias de guardería
-11. Edición de solicitud de estancias de guardería
 12. Cancelación de solicitud de estancias de guardería
 15. Registro nuevo tipo mascota
 
@@ -25,6 +24,7 @@
 
 5. Generar factura de una visita
 6. Añadir pruebas médicas al sistema
+11. Edición de solicitud de estancias de guardería
 14. Generar factura estancia
 19. Historial de facturación de mascotas
 20. Historial de facturación de clientes
