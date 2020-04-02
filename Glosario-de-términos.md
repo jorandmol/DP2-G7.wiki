@@ -2,7 +2,7 @@ A continuación, se presentan los conceptos principales del sistema. Se indicar�
 
 * **Auxiliar de clínica (Admin):** Personal encargado de la gestión de la clínica veterinaria.
 * **Veterinario (Vet):** Trabajador capacitado para tratar a las mascotas.
-* **Mascota (Pet):** Animal que pertenece a un cliente. Puede ser de varios tipos (PetType).
+* **Mascota (Pet):** Animal que pertenece a un cliente. Puede ser de varios tipos **(PetType)**.
 * **Dueño (Owner):** Propietario de una mascota.
 * **Estancia (Stay):** Periodo de tiempo que un dueño reserva para que su mascota pase en la clínica.
 * **Visita (Visit):** Reunión de un veterinario con un cliente para tratar o diagnosticar a su mascota.
