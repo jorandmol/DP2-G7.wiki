@@ -4,4 +4,4 @@ Los auxiliares de la clínica son los administradores de este sistema. Se encarg
 
 Los veterinarios realizan las visitas de las mascotas y les asignan tratamientos médicos.
 
-Por último, los usuarios de la clínica. Estos tienen la posibilidad de pedir citas para una visita veterinaria y reservar una estancia para sus mascotas en la residencia de animales de la clínica.
+Por último, los usuarios de la clínica. Estos tienen la posibilidad de pedir citas para una visita veterinaria y reservar una estancia para sus mascotas en la residencia de animales.
