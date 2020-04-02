@@ -1,1 +1,10 @@
-Términos del sistema
+A continuación, se presentan los conceptos principales del sistema. Se indicará tanto el nombre que recibe en el dominio del problema como el que toma en la implementación del código.
+
+* ***Auxiliar de clínica (Admin): **Personal encargado de la gestión de la clínica veterinaria.
+* **Veterinario (Vet): **Trabajador capacitado para tratar a las mascotas.
+* **Mascota (Pet): **Animal que pertenece a un cliente. Puede ser de varios tipos (PetType).
+* **Dueño (Owner): **Propietario de una mascota.
+* **Estancia (Stay): **Periodo de tiempo que un dueño reserva para que su mascota pase en la clínica.
+* **Visita (Visit): **Reunión de un veterinario con un cliente para tratar o diagnosticar a su mascota.
+* **Cita (Appointment): **Fecha que fija un cliente para tener una visita veterinaria en la clínica.
+* **Tratamiento (Treatment): **Conjunto de medios y procedimientos destinados a la curación de una mascota.
