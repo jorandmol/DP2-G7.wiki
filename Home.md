@@ -2,7 +2,7 @@ Welcome to the DP2-G7 wiki!
 
 ## Documentación del proyecto
 - [Descripción del problema](https://github.com/jorandmol/DP2-G7/wiki/Descripci%C3%B3n-del-problema)
-- [Glosario de términos]()
+- [Glosario de términos](https://github.com/jorandmol/DP2-G7/wiki/Glosario-de-t%C3%A9rminos)
 
 
 ## Sprint 1
