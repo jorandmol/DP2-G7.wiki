@@ -19,5 +19,5 @@ Podemos hablar, por tanto, de cinco subsistemas:
 - [Gestión](https://github.com/jorandmol/DP2-G7/wiki/Rol-admin).
 - [Usuario](https://github.com/jorandmol/DP2-G7/wiki/Rol-vet).
 - [Facturación](https://github.com/jorandmol/DP2-G7/wiki/Rol-owner).
-- [Cliente](https://github.com/jorandmol/DP2-G7/wiki/).
-- [Veterinarios](github.com/jorandmol/DP2-G7/wiki/Subsistema-de-veterinarios).
+- [Cliente](https://github.com/jorandmol/DP2-G7/wiki/Subsistema-de-clientes).
+- [Veterinarios](https://github.com/jorandmol/DP2-G7/wiki/Subsistema-de-veterinarios).
