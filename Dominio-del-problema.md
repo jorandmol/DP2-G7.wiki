@@ -16,8 +16,8 @@ Por último, los usuarios de la clínica, que son los propietarios de las mascot
 
 Podemos hablar, por tanto, de cinco subsistemas:
 
-- [Gestión](https://github.com/jorandmol/DP2-G7/wiki/Rol-admin).
+- [Gestión](https://github.com/jorandmol/DP2-G7/wiki/Subsistema-de-gesti%C3%B3n).
 - [Usuario](https://github.com/jorandmol/DP2-G7/wiki/Rol-vet).
-- [Facturación](https://github.com/jorandmol/DP2-G7/wiki/Rol-owner).
-- [Cliente](https://github.com/jorandmol/DP2-G7/wiki/Subsistema-de-clientes).
+- [Facturación](https://github.com/jorandmol/DP2-G7/wiki/Subsistema-de-facturaci%C3%B3n).
+- [Clientes](https://github.com/jorandmol/DP2-G7/wiki/Subsistema-de-clientes).
 - [Veterinarios](https://github.com/jorandmol/DP2-G7/wiki/Subsistema-de-veterinarios).
