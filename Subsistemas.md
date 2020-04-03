@@ -5,6 +5,3 @@ El sistema de información desarrollado para la clínica veterinaria está integ
 - [Subsistema de facturación](https://github.com/jorandmol/DP2-G7/wiki/Subsistema-de-facturaci%C3%B3n)
 - [Subsistema de clientes](https://github.com/jorandmol/DP2-G7/wiki/Subsistema-de-clientes)
 - [Subsistema de veterinarios](https://github.com/jorandmol/DP2-G7/wiki/Subsistema-de-veterinarios)
-
-
-[Home](https://github.com/jorandmol/DP2-G7/wiki)
