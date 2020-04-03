@@ -10,3 +10,5 @@ A continuación, se presentan los conceptos principales del sistema. Se indicar�
 * **Tratamiento (Treatment):** Conjunto de medios y procedimientos destinados a la curación de una mascota.
 * **Prueba médica (Medical test):** Procedimiento para el análisis de una mascota en una visita.
 * **Banner publicitario (Banner):** Espacio publicitario, situado en la página principal de la web en la que se presentarán anuncios en línea.
+* **Factura:** Informe en la que se detallan los servicios recibidos y su importe, y que se entrega al cliente para que la pague.
+* **Consulta:** Visita veterinaria. También puede hacer referencia al lugar de trabajo del veterinario.
