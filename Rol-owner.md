@@ -1,6 +1,6 @@
 ## Clientes
 
-El rol **propietario** es el que se les asigna a los clientes de la clínica veterinaria.
+El rol **owner** es el que se les asigna a los clientes de la clínica veterinaria, a los propietarios de las mascotas (pets).
 
 Este rol limita a los usuarios a realizar las siguientes acciones:
 
