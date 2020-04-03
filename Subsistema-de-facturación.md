@@ -1,0 +1,3 @@
+El subsistema de facturación permite a los auxiliares de clínica, con rol **[admin](https://github.com/jorandmol/DP2-G7/wiki/Rol-admin)**, realizar una serie de acciones relacionadas con el cobro a clientes.
+
+Son dos las fuentes de ingresos recogidas en el sistema: visitas y estancias. De esta manera, el auxiliar de clínica tiene la facultad de generar facturas para ambas entidades; basadas en un importe, una fecha de expedición y una fecha de vencimiento. También se encarga de actualizar el estado de ellas.
