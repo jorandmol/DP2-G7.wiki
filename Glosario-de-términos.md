@@ -1,6 +1,6 @@
 A continuación, se presentan los conceptos principales del sistema. Se indicará tanto el nombre que recibe en el dominio del problema como el que toma en la implementación del código.
 
-* **Auxiliar de clínica (Admin):** Personal encargado de la gestión de la clínica veterinaria.
+* [**Auxiliar de clínica (Admin):**](https://github.com/jorandmol/DP2-G7/wiki/Rol-admin) Personal encargado de la gestión de la clínica veterinaria.
 * **Veterinario (Vet):** Trabajador capacitado para tratar a las mascotas.
 * **Mascota (Pet):** Animal que pertenece a un cliente. Puede ser de varios tipos **(PetType)**.
 * **Dueño (Owner):** Propietario de una mascota.
