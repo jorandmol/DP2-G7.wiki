@@ -6,10 +6,10 @@ Este es el rol super usuario, pudiendo realizar la gran mayoría de las acciones
 
 Los usuarios con el rol de admin pueden realizar las siguientes acciones:
 
-- Añadir medicinas (editar, borrar?).
-- Añadir tipos de mascota.
-- Añadir tipos de prueba.
-- Añadir banners.
-- Añadir facturas.
-- Añadir veterinarios (Vet).
-- Añadir clientes (Owner).
+- Registrar y editar medicinas.
+- Registrar y editar tipos de mascota.
+- Registrar y editar tipos de prueba.
+- Añadir y eliminar banners.
+- Añadir y editar facturas.
+- Añadir y editar veterinarios (Vet).
+- Añadir y editar clientes (Owner).
