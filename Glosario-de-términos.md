@@ -8,3 +8,4 @@ A continuación, se presentan los conceptos principales del sistema. Se indicar�
 * **Visita (Visit):** Reunión de un veterinario con un cliente para tratar o diagnosticar a su mascota.
 * **Cita (Appointment):** Fecha que fija un cliente para tener una visita veterinaria en la clínica.
 * **Tratamiento (Treatment):** Conjunto de medios y procedimientos destinados a la curación de una mascota.
+* **Prueba médica (Medical test):** Procedimiento para el análisis de una mascota en una visita.
