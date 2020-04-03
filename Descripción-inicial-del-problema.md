@@ -32,15 +32,15 @@ Por lo general, el sistema cuenta con diferentes tipos de usuarios, como veterin
 **3. Cambiar la fecha de una cita**
 |Como cliente quiero poder cambiar las fechas de mis citas concertadas, hasta dos días antes de la fecha de la visita, para reaccionar a cualquier imprevisto.|
 |-|
-|+ El cliente, antes de los dos días anteriores a la fecha, cambia el día de la cita (siempre y cuando esté disponible), por lo que hace saber a la clínica que va a acudir en otra fecha y libera esa fecha para otro usuario.|
-|- El cliente trata de adelantar o atrasar la fecha de la cita a un momento no disponible, por lo que no puede cambiar la fecha y debe acudir el día que determinó anteriormente.|
+|+ El cliente, con más de dos días de antelación y habiendo disponibilidad, cambia el día de la cita, por lo que hace saber a la clínica que va a acudir en otra fecha y libera esa fecha para otro usuario.|
+|- El cliente trata de adelantar o atrasar la fecha de una cita a un día sin disponibilidad, por lo que no puede cambiar la fecha.|
 |- El cliente trata de atrasar la fecha de la cita cuando quedan menos de dos días para la visita, por lo que no puede modificar la fecha y debe de asistir el día anteriormente determinado.|
 
 **4. Listar los tratamientos de mi mascota**
 |Como cliente quiero poder visualizar una lista ordenada por fecha de prescripción de los tratamientos médicos de mi mascota y sus respectivos medicamentos para llevar un control sobre estos y tener conocimiento del historial clínico de mi mascota.|
 |-|
-|+ El cliente visita la información relativa a su mascota y obtiene un listado ordenado por fechas (de la más reciente a la más antigua) de los tratamientos prescritos a su mascota, incluyendo el listado de los medicamentos.|
-|- El cliente visita la información relativa a su mascota y busca un tratamiento que ha finalizado, por lo que no visualiza en el listado.|
+|+ El cliente consulta los tratamientos de una de sus mascotas y obtiene un listado ordenado por fechas (de la más reciente a la más antigua), incluyendo el listado de los medicamentos.|
+|- El cliente consulta los tratamientos de una de sus mascotas y busca uno que ya ha finalizado, por lo que no visualiza en el listado.|
 
 **5. Añadir facturas de estancias y visitas**
 |Como auxiliar de clínica quiero añadir una factura al registrar una visita o una estancia, en la que el importe dependa de un precio base por tipo de mascota, de las pruebas realizadas (en el caso de las visitas) y del número de días que permanece en la clínica (para las estancias) para que los clientes puedan conocer el precio de la visita.|
@@ -111,7 +111,7 @@ Por lo general, el sistema cuenta con diferentes tipos de usuarios, como veterin
 |- El auxiliar de clínica no cambia el estado de la estancia por lo que se mantiene pendiente.|
 
 **15. Registro nuevo tipo mascota**
-|Como auxiliar de clínica quiero registrar nuevos tipos de mascotas en el sistema para que el sistema pueda almacenar un mayor número de especies animales.|
+|Como auxiliar de clínica quiero registrar nuevos tipos de mascotas para que el sistema pueda almacenar un mayor número de especies animales.|
 |-|
 |+ El auxiliar de clínica registra un nuevo tipo de mascota no repetido ni en blanco y el sistema lo añade al listado de tipos de mascotas disponibles.|
 |- El auxiliar de clínica registra un nuevo tipo de mascota en blanco y el sistema rechaza la petición.|
@@ -125,7 +125,7 @@ Por lo general, el sistema cuenta con diferentes tipos de usuarios, como veterin
 
  
 **17. Añadir banners publicitarios**
-|Como auxiliar de clínica quiero poder añadir banners publicitarios en la página principal del sistema para obtener mayores beneficios.|
+|Como auxiliar de clínica quiero poder añadir banners publicitarios en la aplicación para obtener mayores beneficios.|
 |-|
 |+ El auxiliar de clínica intenta añadir un banner publicitario insertando todos los campos necesarios y el banner se añade correctamente.|
 |- El auxiliar de clínica intenta añadir un banner publicitario sin especificar la url de la imagen y el sistema no se lo permite.|
@@ -157,10 +157,12 @@ Por lo general, el sistema cuenta con diferentes tipos de usuarios, como veterin
 |-|
 |+ El auxiliar de clínica intenta añadir un nuevo veterinario insertando todos los campos necesarios y el veterinario se añade correctamente.|
 |- El auxiliar de clínica intenta añadir un nuevo veterinario dejando algún campo vacío sin contar la especialización y el sistema rechaza la creación.|
+|- El auxiliar de clínica intenta añadir un nuevo veterinario con un número de teléfono no válido, un nombre de usuario duplicado o una contraseña no válida y el sistema rechaza la creación.|
 
 **22. Editar veterinario**
 |Como auxiliar de clínica quiero poder editar un veterinario en el sistema para poder cambiar su especialización en caso de que fuese necesario.|
 |-|
 |+ El auxiliar de clínica intenta editar un veterinario insertando todos los campos necesarios y el veterinario se actualiza correctamente.|
 |- El auxiliar de clínica intenta editar un veterinario dejando algún campo vacío sin contar la especialización y el sistema rechaza la edición.|
+|- El auxiliar de clínica intenta editar un nuevo veterinario con un número de teléfono no válido, un nombre de usuario duplicado o una contraseña no válida y el sistema rechaza la edición.|
 
