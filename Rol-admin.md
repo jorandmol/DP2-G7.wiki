@@ -13,3 +13,4 @@ Los usuarios con el rol de admin pueden realizar las siguientes acciones:
 - Añadir y editar facturas.
 - Añadir y editar veterinarios (Vet).
 - Añadir y editar clientes (Owner).
+- Aceptar y rechazar estancias.
