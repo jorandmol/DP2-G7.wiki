@@ -4,7 +4,7 @@ El rol **owner** es el que se les asigna a los clientes de la clínica veterinar
 
 Este rol limita a los usuarios a realizar las siguientes acciones:
 
-- Añadir, editar y eliminar estancias.
+- Añadir, editar y eliminar solicitudes de estancia.
 - Añadir, editar y eliminar citas.
 - Añadir, editar (borrar?) mascotas.
 - Editar su perfil de usuario.
