@@ -7,3 +7,4 @@ Este rol limita a los usuarios a realizar las siguientes acciones:
 - Añadir, editar y eliminar estancias.
 - Añadir, editar y eliminar citas.
 - Añadir, editar (borrar?) mascotas.
+- Editar su perfil de usuario.
