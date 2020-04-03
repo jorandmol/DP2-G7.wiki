@@ -9,3 +9,4 @@ A continuación, se presentan los conceptos principales del sistema. Se indicar�
 * **Cita (Appointment):** Fecha que fija un cliente para tener una visita veterinaria en la clínica.
 * **Tratamiento (Treatment):** Conjunto de medios y procedimientos destinados a la curación de una mascota.
 * **Prueba médica (Medical test):** Procedimiento para el análisis de una mascota en una visita.
+* **Banner publicitario (Banner):** Espacio publicitario, situado en la página principal de la web en la que se presentarán anuncios en línea.
