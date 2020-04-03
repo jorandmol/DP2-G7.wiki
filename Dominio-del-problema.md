@@ -13,3 +13,11 @@ Los auxiliares de la clínica son los administradores de este sistema, encargán
 Los veterinarios registran las visitas de las mascotas y les asignan tratamientos médicos.
 
 Por último, los usuarios de la clínica, que son los propietarios de las mascotas. Estos tienen la posibilidad de pedir citas para una visita veterinaria y reservar una estancia para sus mascotas en la residencia de animales.
+
+Podemos hablar, por tanto, de cinco subsistemas:
+
+- [Gestión](https://github.com/jorandmol/DP2-G7/wiki/Rol-admin).
+- [Usuario](https://github.com/jorandmol/DP2-G7/wiki/Rol-vet).
+- [Facturación](https://github.com/jorandmol/DP2-G7/wiki/Rol-owner).
+- [Cliente]()
+- [Veterinario]()
