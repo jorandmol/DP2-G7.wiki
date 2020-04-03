@@ -4,9 +4,9 @@ La aplicación persigue facilitar a los trabajadores de la clínica el control y
 
 Son tres los usuarios de la aplicación:
 
-- Administrador.
-- Veterinario.
-- Propietario.
+- [Administrador](https://github.com/jorandmol/DP2-G7/wiki/Rol-admin).
+- [Veterinario](https://github.com/jorandmol/DP2-G7/wiki/Rol-vet).
+- [Propietario](https://github.com/jorandmol/DP2-G7/wiki/Rol-owner).
 
 Los auxiliares de la clínica son los administradores de este sistema, encargándose de la gran mayoría de la gestión y uso de la aplicación. Se encargan del registro de veterinarios y clientes, medicamentos, tipos de mascota, etc. También tendrán a su disposición información importante acerca de la situación de facturación de la clínica.
 
