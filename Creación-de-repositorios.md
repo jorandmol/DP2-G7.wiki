@@ -35,4 +35,5 @@ public interface SpringDataAppointmentRepository extends AppointmentRepository, 
 	
 }
 ```
+Las custom queries se especificarán en los SpringDataRepository, tal como se observa en el ejemplo anterior.
 
