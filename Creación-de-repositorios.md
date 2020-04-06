@@ -25,6 +25,7 @@ public interface AppointmentRepository {
     Appointment findById(Integer id);
 }
 ```
+Estas interfaces deben anotarse con la anotación Java @Repository que proporciona el framework.
 
 *SpringDataAppointmentRepository.java*
 ```
