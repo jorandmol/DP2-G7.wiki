@@ -156,6 +156,8 @@ public String initNewAppointmentForm(@PathVariable("ownerId") final int ownerId,
 
 ## **2. Proceso de inserción del objeto en el repositorio.**
 
+![inserccion](https://user-images.githubusercontent.com/44238816/78708986-3e9c6d80-7913-11ea-8923-ad9a935cd667.jpeg)
+
 ### 1. Establecer en una vista del formulario el botón que permite la inserción.
 
 **Ejemplo de botón para el caso de añadir Appointment**
