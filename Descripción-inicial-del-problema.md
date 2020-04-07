@@ -77,11 +77,11 @@ Por lo general, el sistema cuenta con diferentes tipos de usuarios, como veterin
 |- El auxiliar de clínica registra un nuevo tipo de mascota duplicado y el sistema rechaza la petición.|
 
 **10. Solicitud de estancias de guardería**
-|Como auxiliar de clínica quiero añadir estancias de guardería para las mascotas de un cliente durante un periodo de tiempo para que sea atendida y tener un control de estas.|
+|Como cliente quiero pedir estancias de guardería para mis mascotas durante un periodo de tiempo para que sea atendida.|
 |-|
-|+ Se solicita un periodo de tiempo futuro y disponible y es aceptada la petición de guardería.|
-|- Se solicita un periodo de tiempo futuro, pero no disponible, y el sistema rechaza la petición de guardería.|
-|- Se solicita una estancia en la que se ha alcanzado la capacidad máxima de la guardería y el sistema rechaza la petición.|
+|+ El cliente solicita un periodo de tiempo futuro y disponible y se registra la petición de guardería.|
+|- El cliente solicita un periodo de tiempo futuro, pero no disponible, y el sistema rechaza la petición de guardería.|
+|- El cliente solicita una estancia en la que se ha alcanzado la capacidad máxima de la guardería y el sistema rechaza la petición.|
 
 **11. Edición de solicitud de estancias de guardería**
 |Como cliente quiero poder modificar las estancias de guardería de las mascotas para que pueda darlas por finalizadas antes de lo previsto o ampliarlas.|
@@ -92,9 +92,9 @@ Por lo general, el sistema cuenta con diferentes tipos de usuarios, como veterin
 |- Se edita el periodo de tiempo de la solicitud por un nuevo periodo de tiempo pasado y el sistema rechaza los cambios.|
 
 **12. Cancelación de solicitud de estancias de guardería**
-|Como auxiliar de clínica quiero poder cancelar las estancias de guardería de las mascotas para notificar que se van a realizar las reservas.|
+|Como cliente quiero poder cancelar las estancias de guardería de mis mascotas para notificar que no se van a realizar las reservas.|
 |-|
-|+ Se cancela una solicitud y el sistema lo permite y elimina la reserva.|
+|+ El cliente cancela una solicitud y el sistema lo permite y elimina la reserva.|
 |- Se intenta cancelar una solicitud ya confirmada por el auxiliar de clínica y el sistema rechaza la cancelación.|
 
 **13. Datos estadísticos de estancias**
