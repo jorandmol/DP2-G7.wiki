@@ -36,46 +36,45 @@ Por lo general, el sistema cuenta con diferentes tipos de usuarios, como veterin
 |- El cliente trata de adelantar o atrasar la fecha de una cita a un día sin disponibilidad, por lo que no puede cambiar la fecha.|
 |- El cliente trata de atrasar la fecha de la cita cuando quedan menos de dos días para la visita, por lo que no puede modificar la fecha y debe de asistir el día anteriormente determinado.|
 
-**4. Listar los tratamientos de mi mascota**
-|Como cliente quiero poder visualizar una lista ordenada por fecha de prescripción de los tratamientos médicos de mi mascota y sus respectivos medicamentos para llevar un control sobre estos y tener conocimiento del historial clínico de mi mascota.|
-|-|
-|+ El cliente consulta los tratamientos de una de sus mascotas y obtiene un listado ordenado por fechas (de la más reciente a la más antigua) de los tratamientos activos, y un listado de los tratamientos finalizados.|
-|- El cliente trata de consultar los tratamientos de una mascota de otro dueño a través de la url, por lo que no puede visualizar el listado.|
-
-**5. Añadir facturas de estancias y visitas**
-|Como auxiliar de clínica quiero añadir una factura al registrar una visita o una estancia, en la que el importe dependa de un precio base por tipo de mascota, de las pruebas realizadas (en el caso de las visitas) y del número de días que una mascota permanece en la clínica (para las estancias) para que los clientes puedan conocer dicho precio.|
-|-|
-|+ El veterinario registra una visita sin pruebas realizadas y el auxiliar crea una factura de la misma con importe igual al precio base por tipo de mascota.|
-|+ El veterinario registra una visita con pruebas realizadas y el auxiliar crea una factura de la misma con importe igual al precio base por tipo de mascota más las pruebas realizadas.|
-|+ El auxiliar registra una estancia de 5 días y crea una factura de la misma con importe igual al precio base por tipo de mascota más el coste de esos 5 días.|
-|- El auxiliar no registra la mascota de la visita o de la estancia por lo que no se genera ninguna factura.|
-
-**6. Añadir pruebas médicas al sistema**
-|Como auxiliar de clínica quiero registrar pruebas médicas para que puedan ser asignadas a la visita de una mascota.|
-|-|
-|+ El auxiliar de clínica intenta registrar una prueba con todos los campos rellenos y el sistema permite el registro.|
-|- El auxiliar de clínica intenta registrar una prueba médica sin especificar el coste y el sistema no permite el registro.|
-
-**7. Añadir tratamientos médicos a una mascota**
+**4. Añadir tratamientos médicos a una mascota**
 |Como veterinario quiero añadir tratamientos médicos a una mascota para curar sus dolencias o problemas de salud.|
 |-|
 |+ El veterinario intenta añadir un tratamiento médico con todos los campos rellenos y el sistema permite el registro.|
 |+ El veterinario intenta añadir un tratamiento médico con todos los campos rellenos excepto los medicamentos y el sistema permite el registro.|
 |- El veterinario intenta añadir un tratamiento médico sin especificar una descripción y el sistema no permite el registro.|
 
-**8. Añadir medicamentos al sistema**
+**5. Listar los tratamientos de mi mascota**
+|Como cliente quiero poder visualizar una lista ordenada por fecha de prescripción de los tratamientos médicos de mi mascota y sus respectivos medicamentos para llevar un control sobre estos y tener conocimiento del historial clínico de mi mascota.|
+|-|
+|+ El cliente consulta los tratamientos de una de sus mascotas y obtiene un listado ordenado por fechas (de la más reciente a la más antigua) de los tratamientos activos, y un listado de los tratamientos finalizados.|
+|- El cliente trata de consultar los tratamientos de una mascota de otro dueño a través de la url, por lo que no puede visualizar el listado.|
+
+**6. Añadir medicamentos al sistema**
 |Como auxiliar de clínica quiero registrar medicamentos en el sistema para que puedan asignarse a los distintos tratamientos que se apliquen.|
 |-|
 |+ El auxiliar de clínica intenta registrar un medicamento con todos los campos rellenos y el sistema permite el registro.|
 |- El auxiliar de clínica intenta registrar un medicamento con nombre duplicado y el sistema no permite el registro.|
 |- El auxiliar de clínica intenta registrar un medicamento con un código no válido y el sistema no permite el registro.|
 
-**9. Historial de visitas de mascota**
+**7. Añadir pruebas médicas al sistema**
+|Como auxiliar de clínica quiero registrar pruebas médicas para que puedan ser asignadas a la visita de una mascota.|
+|-|
+|+ El auxiliar de clínica intenta registrar una prueba con todos los campos rellenos y el sistema permite el registro.|
+|- El auxiliar de clínica intenta registrar una prueba médica sin especificar el coste y el sistema no permite el registro.|
+
+**8. Historial de visitas de mascota**
 |Como veterinario quiero obtener el historial de visitas, pruebas realizadas, tratamientos y medicinas que se han aplicado a una mascota durante el último año y poder filtrar por periodo de tiempo.|
 |-|
 |+ El veterinario accede al historial de una mascota sin filtrar y obtiene la información relacionada con las visitas del último año.|
 |+ El veterinario accede al historial de una mascota y filtra por un periodo de fechas pasado y obtiene la información relacionada con las visitas realizadas dentro de ese periodo.|
 |- El veterinario accede al historial de una mascota y filtra por un periodo de fechas futura y no obtiene información alguna.|
+
+**9. Registro nuevo tipo mascota**
+|Como auxiliar de clínica quiero registrar nuevos tipos de mascotas para que el sistema pueda almacenar un mayor número de especies animales.|
+|-|
+|+ El auxiliar de clínica registra un nuevo tipo de mascota no repetido ni en blanco y el sistema lo añade al listado de tipos de mascotas disponibles.|
+|- El auxiliar de clínica registra un nuevo tipo de mascota en blanco y el sistema rechaza la petición.|
+|- El auxiliar de clínica registra un nuevo tipo de mascota duplicado y el sistema rechaza la petición.|
 
 **10. Solicitud de estancias de guardería**
 |Como auxiliar de clínica quiero añadir estancias de guardería para las mascotas de un cliente durante un periodo de tiempo para que sea atendida y tener un control de estas.|
@@ -112,32 +111,32 @@ Por lo general, el sistema cuenta con diferentes tipos de usuarios, como veterin
 |+ El cliente registra una petición de estancia en la clínica para su mascota y el auxiliar rechaza la estancia.|
 |- El auxiliar de clínica no cambia el estado de la estancia por lo que se mantiene pendiente.|
 
-**15. Registro nuevo tipo mascota**
-|Como auxiliar de clínica quiero registrar nuevos tipos de mascotas para que el sistema pueda almacenar un mayor número de especies animales.|
-|-|
-|+ El auxiliar de clínica registra un nuevo tipo de mascota no repetido ni en blanco y el sistema lo añade al listado de tipos de mascotas disponibles.|
-|- El auxiliar de clínica registra un nuevo tipo de mascota en blanco y el sistema rechaza la petición.|
-|- El auxiliar de clínica registra un nuevo tipo de mascota duplicado y el sistema rechaza la petición.|
-
-**16. Editar estado factura**
-|Como auxiliar de clínica quiero cambiar el estado de una factura para gestionar la contabilidad de los pagos.|
-|-|
-|+ El auxiliar de clínica edita el estado de una factura no pagada y el sistema registra el cambio.|
-|- El auxiliar de clínica edita el estado de una factura pagada y el sistema rechaza el cambio.|
-
- 
-**17. Añadir banners publicitarios**
+**15. Añadir banners publicitarios**
 |Como auxiliar de clínica quiero poder añadir banners publicitarios en la aplicación para obtener mayores beneficios.|
 |-|
 |+ El auxiliar de clínica intenta añadir un banner publicitario insertando todos los campos necesarios y el banner se añade correctamente.|
 |- El auxiliar de clínica intenta añadir un banner publicitario sin especificar la url de la imagen y el sistema no se lo permite.|
 |- El auxiliar de clínica intenta añadir un banner publicitario sin especificar la url de la empresa con la que se colabora y el sistema no se lo permite.|
 
-**18. Eliminar banners publicitarios**
+**16. Eliminar banners publicitarios**
 |Como auxiliar de clínica quiero poder eliminar banners publicitarios del sistema para finalizar la colaboración con una empresa.|
 |-|
 |+ El auxiliar de clínica solicita eliminar un banner publicitario y el banner se elimina correctamente.|
 |- El auxiliar de clínica trata de eliminar un banner que no ha expirado (la fecha de fin de colaboración es posterior a la actual), por lo que no puede borrarlo.|
+
+**17. Añadir facturas de estancias y visitas**
+|Como auxiliar de clínica quiero añadir una factura al registrar una visita o una estancia, en la que el importe dependa de un precio base por tipo de mascota, de las pruebas realizadas (en el caso de las visitas) y del número de días que una mascota permanece en la clínica (para las estancias) para que los clientes puedan conocer dicho precio.|
+|-|
+|+ El veterinario registra una visita sin pruebas realizadas y el auxiliar crea una factura de la misma con importe igual al precio base por tipo de mascota.|
+|+ El veterinario registra una visita con pruebas realizadas y el auxiliar crea una factura de la misma con importe igual al precio base por tipo de mascota más las pruebas realizadas.|
+|+ El auxiliar registra una estancia de 5 días y crea una factura de la misma con importe igual al precio base por tipo de mascota más el coste de esos 5 días.|
+|- El auxiliar no registra la mascota de la visita o de la estancia por lo que no se genera ninguna factura.|
+
+**18. Editar estado factura**
+|Como auxiliar de clínica quiero cambiar el estado de una factura para gestionar la contabilidad de los pagos.|
+|-|
+|+ El auxiliar de clínica edita el estado de una factura no pagada y el sistema registra el cambio.|
+|- El auxiliar de clínica edita el estado de una factura pagada y el sistema rechaza el cambio.|
 
 **19. Historial de facturación de mascotas**
 |Como cliente quiero poder ver el historial de facturación de cada una de mis mascotas y tener la opción de filtrarlo por año para poder llevar un control exhaustivo de los pagos realizados.|
@@ -167,4 +166,5 @@ Por lo general, el sistema cuenta con diferentes tipos de usuarios, como veterin
 |+ El auxiliar de clínica intenta editar un veterinario insertando todos los campos necesarios y el veterinario se actualiza correctamente.|
 |- El auxiliar de clínica intenta editar un veterinario dejando algún campo vacío sin contar la especialización y el sistema rechaza la edición.|
 |- El auxiliar de clínica intenta editar un nuevo veterinario con un número de teléfono no válido, un nombre de usuario duplicado o una contraseña no válida y el sistema rechaza la edición.|
+
 
