@@ -222,7 +222,7 @@ public class AppointmentValidator implements Validator {
 
 En primer lugar, se comprobará que el usuario tiene permisos para solicitar una nueva cita. En el caso en el que el usuario tenga acceso:
 
- 1. Se comprobará si los atributos de la entidad tienen errores (pudiera ser por los '@' o por el 'validator'), y si los tiene, se imprimirán.
+ 1. Se comprobará si los atributos de la entidad tienen errores (pudiera ser por los '@' o por el 'validator'), y si los tiene, implicaría el retorno a la vista del formulario con los errores.
 
  2. Se intentará guardar el objeto en la BD. Si hubiera una restricción orientada a datos (cualquiera que implique llamar al servicio) el servicio se encargaría de lanzar la excepción, la cual, se recogería en el controlador e implicaría el retorno a la vista del formulario con los errores.
 
@@ -272,7 +272,7 @@ public String processNewAppointmentForm(@Valid Appointment appointment, final Bi
 
 **Ejemplo del servicio para el caso de añadir Appointment**
 
-En este método se puede observar una validación a nivel de datos. Restricción: "Un veterinario no puede tener más de 4 citas asignadas en un día", como podemos visualizar, es necesario una consulta a la BD (llamada al servicio).
+En este método se puede observar una validación a nivel de datos. Restricción: "Un veterinario no puede tener más de 4 citas asignadas en un día". Como podemos visualizar, es necesario una consulta a la BD (llamada al servicio).
 
 *AppointmentService.java*
 
