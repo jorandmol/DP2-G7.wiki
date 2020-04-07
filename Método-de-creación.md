@@ -2,6 +2,8 @@ El método de creación de cualquier funcionalidad se realizará de la siguiente
 
 ## **1. Proceso de obtención del formulario**
 
+![obtencion](https://user-images.githubusercontent.com/44238816/78689539-bc9e4b80-78f6-11ea-9103-3c267a770164.jpeg)
+
 ### 1. Establecer en una vista/menú el botón/enlace que permite la consulta.
 
 **Ejemplo de botón para el caso de añadir Appointment**
