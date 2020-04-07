@@ -1,6 +1,6 @@
 El método de creación de cualquier funcionalidad se realizará de la siguiente manera.
 
-## **1. Proceso de obtención del formulario**
+# **1. Proceso de obtención del formulario**
 
 ![obtencion](https://user-images.githubusercontent.com/44238816/78689539-bc9e4b80-78f6-11ea-9103-3c267a770164.jpeg)
 
@@ -154,7 +154,7 @@ public String initNewAppointmentForm(@PathVariable("ownerId") final int ownerId,
 
 ```
 
-## **2. Proceso de inserción del objeto en el repositorio.**
+# **2. Proceso de inserción del objeto en el repositorio.**
 
 ![inserccion](https://user-images.githubusercontent.com/44238816/78708986-3e9c6d80-7913-11ea-8923-ad9a935cd667.jpeg)
 
