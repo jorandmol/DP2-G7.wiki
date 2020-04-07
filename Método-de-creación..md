@@ -1,8 +1,10 @@
 El método de creación de cualquier funcionalidad se realizará de la siguiente manera.
 
+## **1. Obtención del formulario**
+
 1. Establecer en una vista/menú el botón/enlace que permite la consulta.
 
-**Ejemplo para el caso de añadir Appointment**
+**Ejemplo de botón para el caso de añadir Appointment**
 
 *ownerDetails.jsp*
 ```
@@ -15,4 +17,39 @@ El método de creación de cualquier funcionalidad se realizará de la siguiente
         <a href="${fn:escapeXml(appointmentUrl)}" class="btn btn-default">Add Appointment</a>
     </td>
 </tr>
+```
+
+2. Crear o utilizar el controlador adecuado NombreEntidadController.java.
+
+Esta clase contendrá un método que recogerá la petición. Antes de permitir que se lleve a cabo la acción debe comprobarse que el usuario tiene permitido el acceso.
+
+**Ejemplo de método externo para restringir el acceso a usuarios para el caso de Appointment**
+
+Se puede observar que se comprueba que: únicamente puede ser creada por un owner, el owner para el que se está creando la cita es el logueado y el animal que necesita la cita es propiedad del owner que la crea.
+
+*AppointmentController.java*
+
+```
+private Boolean securityAccessRequestAppointment(Integer ownerId, Integer petId) {
+
+	Boolean res = false;
+	String authority = SecurityContextHolder.getContext().getAuthentication().getAuthorities().stream()
+			.collect(Collectors.toList()).get(0).toString();
+	String username = SecurityContextHolder.getContext().getAuthentication().getName();
+
+	Owner owner = this.ownerService.findOwnerById(ownerId);
+	Pet pet = this.petService.findPetById(petId);
+	Boolean isHisPet = owner.getPets().contains(pet);
+
+	if (authority.equals("owner") && username.equals(owner.getUser().getUsername()) && isHisPet) {
+		res = true;
+	}
+	return res;
+}
+```
+
+**Ejemplo de método que recoge la petición get para el caso de Appointment**
+
+*AppointmentController.java*
+
 ```
