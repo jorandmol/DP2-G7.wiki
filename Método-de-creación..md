@@ -53,3 +53,24 @@ private Boolean securityAccessRequestAppointment(Integer ownerId, Integer petId)
 *AppointmentController.java*
 
 ```
+@GetMapping(value = "/owners/{ownerId}/pets/{petId}/appointments/new")
+public String initNewAppointmentForm(@PathVariable("ownerId") final int ownerId,
+	@PathVariable("petId") final int petId, ModelMap model) {
+
+	if (this.securityAccessRequestAppointment(ownerId, petId)) {
+		Owner owner = this.ownerService.findOwnerById(ownerId);
+		Pet pet = this.petService.findPetById(petId);
+			
+		Appointment appointment = new Appointment();
+		appointment.setOwner(owner);
+		appointment.setPet(pet);
+			
+		model.addAttribute("appointment", appointment);
+		model.put("appointmentPet", appointment.getPet());
+			
+		return AppointmentController.VIEWS_PETS_CREATE_OR_UPDATE_APPOINTMENT_FORM;
+	} else {
+		return "redirect:/oups";
+	}
+}
+```
