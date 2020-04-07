@@ -23,7 +23,7 @@ El método de creación de cualquier funcionalidad se realizará de la siguiente
 
 Esta clase contendrá un método que recogerá la petición. Antes de permitir que se lleve a cabo la acción debe comprobarse que el usuario tiene permitido el acceso.
 
-**Ejemplo de método externo para restringir el acceso a usuarios para el caso de Appointment**
+**Ejemplo de método externo para restringir el acceso a usuarios para el caso de añadir Appointment**
 
 Se puede observar que se comprueba que: únicamente puede ser creada por un owner, el owner para el que se está creando la cita es el logueado y el animal que necesita la cita es propiedad del owner que la crea.
 
@@ -48,7 +48,7 @@ private Boolean securityAccessRequestAppointment(Integer ownerId, Integer petId)
 }
 ```
 
-**Ejemplo de método que recoge la petición get para el caso de Appointment**
+**Ejemplo de método que recoge la petición get para el caso de añadir Appointment**
 
 *AppointmentController.java*
 
