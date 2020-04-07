@@ -23,9 +23,9 @@ El método de creación de cualquier funcionalidad se realizará de la siguiente
 
 Esta clase contendrá un método que recogerá la petición. Antes de permitir que se lleve a cabo la acción debe comprobarse que el usuario tiene permitido el acceso. Opciones:
 
-1.- Validar el usuario. Tras esto crear el objeto vacío, añadir los atributos que queremos que se muestren en la vista y por último redirigir a la vista.
+1. Validar el usuario. Tras esto crear el objeto vacío, añadir los atributos que queremos que se muestren en la vista y por último redirigir a la vista.
 
-2.- (Menos recomendable) Al realizarse una petición que se ejecute el método de inicialización (loadObject). Tras esto, que el método que recoge la petición valide el usuario y por último redirigir a la vista.
+2. (Menos recomendable) Al realizarse una petición que se ejecute el método de inicialización (loadObject). Tras esto, que el método que recoge la petición valide el usuario y por último redirigir a la vista.
 
 **Ejemplo de método externo para restringir el acceso a usuarios para el caso de añadir Appointment**
 
