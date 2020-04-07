@@ -19,9 +19,9 @@ El método de eliminación de cualquier funcionalidad se realizará de la siguie
 </td>
 ```
 
-### 2. Eliminar el objeto haciendo uso del controlador adecuado NombreEntidadController.java.
+### 2. utilizar el controlador adecuado NombreEntidadController.java.
 
-Antes de permitir que se lleve a cabo la acción deben comprobarse varias cosas:
+Esta clase contendrá el método que eliminará el objeto. Antes de permitir que se lleve a cabo la acción deben comprobarse varias cosas:
 
 1. El usuario tiene permitido el acceso. 
 
