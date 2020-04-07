@@ -1,6 +1,6 @@
 El método de creación de cualquier funcionalidad se realizará de la siguiente manera.
 
-## **1. Obtención del formulario**
+## **1. Proceso de obtención del formulario**
 
 ### 1. Establecer en una vista/menú el botón/enlace que permite la consulta.
 
@@ -78,3 +78,7 @@ public String initNewAppointmentForm(@PathVariable("ownerId") final int ownerId,
 	}
 }
 ```
+
+## **2. Proceso de inserción del objeto en el repositorio.**
+
+
