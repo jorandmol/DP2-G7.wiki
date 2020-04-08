@@ -31,7 +31,8 @@ En segundo lugar, se enumeran las estancias de dicha mascota ordenadas por fecha
 @GetMapping(value = "/owners/*/pets/{petId}/stays")
 public String initStayList(@PathVariable("petId") int petId, Map<String, Object> model) {
 	Pet pet = this.petService.findPetById(petId);
-	List<Stay> stays= pet.getStays().stream().sorted((a,b)-> a.getRegisterDate().compareTo(b.getRegisterDate())).collect(Collectors.toList());
+	List<Stay> stays= pet.getStays().stream().sorted((a,b)->
+            a.getRegisterDate().compareTo(b.getRegisterDate())).collect(Collectors.toList());
 	model.put("stays", stays);
 	model.put("pet", pet);
 	return "pets/staysList";
