@@ -57,4 +57,4 @@ public Pet findPetById(int id) throws DataAccessException {
 
 ### 3. Utilizar el repositorio adecuado NombreEntidadRepository.java.
 
-Esta clase contendrá el método que realizará el listado de objetos. Para consultar como crearlo correctamente accede a [Creación de repositorio](https://github.com/jorandmol/DP2-G7/wiki/Creaci%C3%B3n-de-repositorios).
+Esta clase contendrá el método que realizará el listado de objetos. Para consultar como crearlo correctamente accede a [creación de repositorio](https://github.com/jorandmol/DP2-G7/wiki/Creaci%C3%B3n-de-repositorios).
