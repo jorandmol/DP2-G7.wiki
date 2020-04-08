@@ -46,9 +46,11 @@
 |+ El veterinario añade un nuevo medicamento y la actualización se completa.|
 |- El veterinario añade un medicamento que ya había sido introducido por lo que la actualización no se completa.|
 
-**9. Eliminar el tratamiento de una mascota**
+**9. Eliminar registros del historial de tratamientos de una mascota**
 |Como veterinario quiero poder eliminar los tratamientos de una mascota para que no se siga tratando.|
-|?????????????????????????? Creo que no tiene mucho sentido si queremos hacer lo del historial.|
+|-|
+|+|
+|-|
 
 **10. Actualizar los datos de perfil de usuario**
 |Como cliente quiero poder editar los datos de mi perfil de usuario para solucionar posibles errores o actualizarlo.|
