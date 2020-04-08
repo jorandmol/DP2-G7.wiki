@@ -57,6 +57,59 @@ public Pet findPetById(int id) throws DataAccessException {
 }
 ```
 
-### 3. Utilizar el repositorio adecuado NombreEntidadRepository.java.
+### 4. Utilizar el repositorio adecuado NombreEntidadRepository.java.
 
 Esta clase contendrá el método que obtendrá los objetos para realizar el listado. Para consultar como crear un repositorio correctamente accede a [creación de repositorio](https://github.com/jorandmol/DP2-G7/wiki/Creaci%C3%B3n-de-repositorios).
+
+### 5. Crear la vista del listado objetosList.jsp.
+
+**Ejemplo de vista para el caso de listar stays**
+
+*staysList.jsp*
+
+```
+<petclinic:layout pageName="stays">
+	<b>Pet</b>
+    <table class="table table-striped">
+        <thead>
+        <tr>
+            <th>Name</th>
+            <th>Birth Date</th>
+            <th>Type</th>
+            <th>Owner</th>
+        </tr>
+        </thead>
+        <tr>
+            <td><c:out value="${pet.name}"/></td>
+            <td><petclinic:localDate date="${pet.birthDate}" pattern="yyyy/MM/dd"/></td>
+            <td><c:out value="${pet.type.name}"/></td>
+            <td><c:out value="${pet.owner.firstName} ${pet.owner.lastName}"/></td>
+        </tr>
+    </table>
+
+
+    <h2>Stays</h2>
+    <table id="medicinesTable" class="table table-striped">
+        <thead>
+        <tr>
+        	<th>Register date</th>
+        	<th>Release date</th>
+        	<th>Actions</th>
+        </tr>
+        </thead>
+        <tbody>
+        <c:forEach items="${stays}" var="stay">
+            <tr>
+                <td>
+                   <c:out value="${stay.registerDate}"/>
+                </td>
+                <td>
+                   <c:out value="${stay.releaseDate}"/>
+                </td> 
+            </tr>
+        </c:forEach>
+        </tbody>
+    </table>
+    <div>
+</petclinic:layout>
+```
