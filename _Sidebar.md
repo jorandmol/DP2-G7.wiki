@@ -8,5 +8,5 @@ Proyecto
 - [Descripción inicial ](https://github.com/jorandmol/DP2-G7/wiki/Descripci%C3%B3n-inicial-del-problema)
 
 Features
--
--
+- [Create Feature](https://github.com/jorandmol/DP2-G7/wiki/Create-Feature)
+- [Delete Feature](https://github.com/jorandmol/DP2-G7/wiki/Delete-Feature)
