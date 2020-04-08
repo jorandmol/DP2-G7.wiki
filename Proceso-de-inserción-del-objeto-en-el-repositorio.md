@@ -72,6 +72,8 @@ En primer lugar, se comprobará que el usuario tiene permisos para solicitar una
 
  2. Se intentará guardar el objeto en la BD. Si hubiera una restricción orientada a datos (cualquiera que implique llamar al servicio) el servicio se encargaría de lanzar la excepción, la cual, se recogería en el controlador e implicaría el retorno a la vista del formulario con los errores.
 
+ 3. 
+
 **Ejemplo de método que recoge la petición post para el caso de añadir Appointment**
 
 En este método se hace uso de un try/catch, esto es debido a que existe una restricción a nivel de datos (siguiente método).
