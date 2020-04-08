@@ -14,7 +14,7 @@
 </dt>
 ```
 
-### 2. utilizar el controlador adecuado NombreEntidadController.java.
+### 2. Utilizar el controlador adecuado NombreEntidadController.java.
 
 Esta clase contendrá el método que realizará el listado de objetos. En este, debemos realizar una consulta a la BD para conseguir los objetos que queremos listar. Los objetos se almacenarán en atributos que permitirán obtener los datos en la vista. Por último, se redirige a la vista del listado.
 
@@ -37,7 +37,7 @@ public String initStayList(@PathVariable("petId") int petId, Map<String, Object>
 }
 ```
 
-### 3. utilizar el servicio adecuado NombreEntidadService.java.
+### 3. Utilizar el servicio adecuado NombreEntidadService.java.
 
 Esta clase contendrá el método que realizará el listado de objetos. En este, debemos realizar una consulta a la BD para conseguir los objetos que queremos listar, y ordenar o restringir los datos que no queremos que se impriman.
 
@@ -55,6 +55,6 @@ public Pet findPetById(int id) throws DataAccessException {
 }
 ```
 
-### 3. utilizar el repositorio adecuado NombreEntidadRepository.java.
+### 3. Utilizar el repositorio adecuado NombreEntidadRepository.java.
 
 Esta clase contendrá el método que realizará el listado de objetos. Para consultar como crearlo correctamente accede a [Creación de repositorio](https://github.com/jorandmol/DP2-G7/wiki/Creaci%C3%B3n-de-repositorios).
