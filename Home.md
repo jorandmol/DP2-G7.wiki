@@ -8,5 +8,5 @@
 
 ## Features
 - [Create Feature](https://github.com/jorandmol/DP2-G7/wiki/Create-Feature)
-- [Delete Feature](https://github.com/jorandmol/DP2-G7/wiki/Delete-Feature)
 - [List Feature](https://github.com/jorandmol/DP2-G7/wiki/List-Feature)
+- [Delete Feature](https://github.com/jorandmol/DP2-G7/wiki/Delete-Feature)
