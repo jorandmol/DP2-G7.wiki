@@ -1,4 +1,3 @@
-![obtencion](https://user-images.githubusercontent.com/44238816/78689539-bc9e4b80-78f6-11ea-9103-3c267a770164.jpeg)
 
 ### 1. Establecer en una vista/menú el botón/enlace que permite la consulta.
 
