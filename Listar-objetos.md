@@ -22,7 +22,7 @@ Esta clase contendrá el método que realizará el listado de objetos. En este, 
 
 En este método podemos observar que se solicitan dos objetos de la BD, esto es debido a que se realizan "dos" listados. 
 En primer lugar, se detallan las propiedades de la mascota. 
-En segundo lugar, se enumeran las estancias de dicha mascota ordenadas por fecha de entrada (normalmente ).
+En segundo lugar, se enumeran las estancias de dicha mascota ordenadas por fecha de entrada (se podría realizar en el servicio si queremos hacer la validación a los datos que solicitamos), en este caso se realiza en el controlador pues pedimos pet y reutilizamos un método ya creado para conseguir las estancias.
 
 *StayController.java*
 
@@ -44,8 +44,17 @@ Esta clase contendrá el método que realizará el listado de objetos. En este, 
 
 **Ejemplo del método para el caso de listar stays**
 
-*StayService.java*
+En este caso, como se está solicitando una pet por id, se llama al PetService.java.
+
+*PetService.java*
 
 ```
-
+@Transactional(readOnly = true)
+public Pet findPetById(int id) throws DataAccessException {
+	return petRepository.findById(id);
+}
 ```
+
+### 3. utilizar el repositorio adecuado NombreEntidadRepository.java.
+
+Esta clase contendrá el método que realizará el listado de objetos. Para consultar como crearlo correctamente accede a [Creación de repositorio](https://github.com/jorandmol/DP2-G7/wiki/Creaci%C3%B3n-de-repositorios).
