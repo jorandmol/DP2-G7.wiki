@@ -1,1 +1,1 @@
-d
+\insertimageboxed[]{C:\Users\jorgi_000\Downloads\Telegram Desktop}{}{Modelo UML de clases}
