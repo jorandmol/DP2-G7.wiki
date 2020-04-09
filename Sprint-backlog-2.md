@@ -1,28 +1,33 @@
 ### _Pareja 1 (Alejandro y Mario)_ 
 
-HU-1. Concertar una cita
+H01. Concertar una cita
 
-HU-2. Cancelar una cita
+H02. Cancelar una cita
 
-HU-3. Cambiar la fecha de una cita
+H03. Cambiar la fecha de una cita
 
-HU-5. Listar los tratamientos de mi mascota
+H04. Listar los tratamientos de mi mascota
+
 
 ### _Pareja 2 (Fernando y Jorge)_
 
-HU-6. Añadir medicamentos al sistema
+H05. Añadir medicamentos al sistema
 
-HU-10. Solicitud de estancias de guardería
+H06. Registro de nuevo tipo mascota
 
-HU-12. Cancelación de solicitud de estancias de guardería
+H07. Solicitud de estancias de guardería
 
-HU-9. Registro nuevo tipo mascota
+H08. Cancelación de solicitud de estancias de guardería
+
 
 ### _Pareja 3 (Elena y Juan Carlos)_
-HU-15. Añadir banners publicitarios
 
-HU-16. Eliminar banners publicitarios
+H09. Añadir banners publicitarios
 
-HU-21. Añadir nuevo veterinario
+H10. Eliminar banners publicitarios
 
-HU-22. Editar veterinario
+H11. Añadir nuevo veterinario
+
+H12. Editar veterinario
+
+H13. Actualizar los datos de perfil de usuario
