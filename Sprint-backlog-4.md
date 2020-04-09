@@ -1,5 +1,7 @@
-HU-4. Añadir tratamientos médicos a las visitas de una mascota
+H15. Añadir pruebas médicas al sistema
 
-HU-8. Historial de visitas de mascota
+H19. Actualizar los tipos de mascota
 
-HU-13. Datos estadísticos de estancias
+H21. Aceptar o rechazar un registro de mascota
+
+H22. Actualizar los datos de una visita
