@@ -24,6 +24,7 @@ _Vet_
 _Owner_
 - Validación duplicidad de username en la edición.
 
+***
 
 **NUEVAS HISTORIAS**
 ### _Pareja 1 (Alejandro y Mario)_ 
