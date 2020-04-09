@@ -1,16 +1,16 @@
-- **Appointment**: Reserva online realizada por el cliente para su mascota en el periodo de disponibilidad del veterinario para acordar una visita a la clínica en una fecha determinada.
-- **Treatment**: Medio que se emplea para curar a una mascota, el cual comprende un grupo de medicamentos y una descripción de su modo de aplicación.
-- **Medicine**: Sustancia que sirve para curar o prevenir una enfermedad, para reducir sus efectos o para aliviar un dolor físico.
-- **Stay**: Periodo de tiempo que la mascota de un cliente permanece en el hotel de PetClinic.
-- **StayStatus**:
-- **Banner**: Espacio publicitario, situado en la página principal de la web en la que se presentarán anuncios en línea. 
-- **MedicalTest**: Procedimiento llevado a cabo a una mascota por parte del veterinario en una visita para realizar un diagnóstico.
-- **Visit**:
-- **Pet**:
-- **PetType**:
-- **ReceiptStatus**:
-- **Specialty**:
-- **Vet**:
-- **Owner**:
-- **Person**:
-- **User**:
+- **Appointment**: cita solicitada por un propietario para realizar un visita veterinaria con su mascota en el día seleccionado.
+- **Banner**: espacio publicitario situado en el footer de la web en la que se presentarán anuncios en línea.
+- **MedicalTest**: prueba médica realizada a una mascota por parte del veterinario en una visita.
+- **Medicine**: forma parte de un tratamiento médico aplicado a una mascota.
+- **Owner**: propietario de una mascota y el cliente de PetClinic.
+- **Person**: individuo que puede ser cliente o miembro de la clínica veterinaria.
+- **Pet**: mascota que es atendida en la clínica veterinaria y pertenece a un propietario.
+- **PetType**: tipo de mascota (perro, gato, pájaro...).
+- **Specialty**: especialidad veterinaria de un veterinario.
+- **Stay**: estancia temporal en la que la mascota de un cliente permanece en la guardería veterinaria de PetClinic.
+- **StayStatus**: estado de la solicitud de la estancia en la guardería veterinaria.
+- **Treatment**: prescripción veterinaria que se emplea para curar a una mascota o para mejorar su salud a través de medicinas.
+- **TreatmentHistory**: historial de cambios que sufre un tratamiento veterinario en el tiempo.
+- **User**: usuario con credenciales de acceso al sistema (admin, owner y veterinarian).
+- **Vet**: veterinario que trabaja en la clínica y atiende a las mascotas.
+- **Visit**: visita veterinaria en la que un veterinario registra la atención que recibe una mascota.
