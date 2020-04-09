@@ -1,1 +1,1 @@
-![](C:\Users\jorgi_000\Downloads\Telegram Desktop)
+d
