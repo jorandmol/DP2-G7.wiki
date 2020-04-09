@@ -27,7 +27,9 @@ _Owner_
 ***
 
 **NUEVAS HISTORIAS**
+
 **_Pareja 1 (Alejandro y Mario)_**
+
 H14. Añadir tratamientos médicos a una mascota
 
 H24. Eliminar registros del historial de tratamientos de una mascota
@@ -35,6 +37,7 @@ H24. Eliminar registros del historial de tratamientos de una mascota
 H23. Actualizar el tratamiento de una mascota
 
 **_Pareja 2 (Fernando y Jorge)_**
+
 H16. Edición de solicitud de estancias de guardería
 
 H17. Confirmar o cancelar una estancia
@@ -42,6 +45,7 @@ H17. Confirmar o cancelar una estancia
 H18. Actualizar los datos de un medicamento
 
 **_Pareja 3 (Elena y Juan Carlos)_**
+
 H15. Añadir pruebas médicas al sistema
 
 H20. Actualizar las pruebas médicas
