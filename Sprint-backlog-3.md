@@ -1,22 +1,29 @@
 **CORRECCIONES DEL SPRINT ANTERIOR**
+***
 _Appointment_ 
 - Que solo se muestren citas futuras en la vista ownerDetails.
 - 6 citas máximo por veterinario cada día.
 - La misma pet no puede tener dos citas un mismo día.
+***
 _Treatment_
 - Mostrar una lista de tratamientos activos y otra (debajo) con los tratamientos finalizados.
+***
 _Stay_
 - Validaciones de fechas (eliminar la del medio).
 - Máximo 10 estancias en un día.
 - Validar solapamiento de fechas.
 - Implementar como solicitud-confirmación.
 - No se puede cancelar ni editar una estancia si ya está confirmada.
+***
 _Banners_
 - Cambiar en el controlador el método delete (que retorne “redirect:/banners”).
+***
 _Vet_
 - Validación duplicidad de username en la edición.
+***
 _Owner_
 - Validación duplicidad de username en la edición.
+***
 
 **NUEVAS HISTORIAS**
 ### _Pareja 1 (Alejandro y Mario)_ 
