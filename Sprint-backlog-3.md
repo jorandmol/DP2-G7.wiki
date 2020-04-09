@@ -48,4 +48,6 @@ H20. Actualizar las pruebas médicas
 
 H25. Solicitar el registro de una nueva mascota
 
-Historias para el 21 de abril. Se deben completar, al menos, 3 HU (una por cada pareja). Es decir, deben de estar implementadas las funcionalidades y perfectamente probadas. También las corrección del anterior sprint.
+***
+
+Historias para el 21 de abril. Se deben completar, al menos, 3 HU (una por cada pareja). Es decir, deben de estar implementadas las funcionalidades y perfectamente probadas. También las correcciones del anterior sprint.
