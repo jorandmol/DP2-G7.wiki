@@ -6,6 +6,7 @@ Proyecto
 - [Subsistemas](https://github.com/jorandmol/DP2-G7/wiki/Subsistemas)
 - [Product backlog](https://github.com/jorandmol/DP2-G7/wiki/Product-backlog)
 - [Historias de usuario](https://github.com/jorandmol/DP2-G7/wiki/Historias-de-usuario)
+- [Modelo de clases](https://github.com/jorandmol/DP2-G7/wiki/Modelo-de-clases)
 
 Features
 - [Create Feature](https://github.com/jorandmol/DP2-G7/wiki/Create-Feature)
