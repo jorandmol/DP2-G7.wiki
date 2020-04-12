@@ -1,4 +1,4 @@
-**CORRECCIONES DEL SPRINT ANTERIOR**
+## Hotfixes del sprint 2
 
 _Appointment_ 
 - Que solo se muestren citas futuras en la vista ownerDetails.
@@ -24,34 +24,33 @@ _Vet_
 _Owner_
 - Validación duplicidad de username en la edición.
 
-***
-
-**NUEVAS HISTORIAS**
+## Nuevas historias de usuario a implementar
 
 **_Pareja 1 (Alejandro y Mario)_**
 
-H14. Añadir tratamientos médicos a una mascota
+H14. Añadir tratamientos médicos a una mascota.
 
-H24. Eliminar registros del historial de tratamientos de una mascota
+H23. Actualizar el tratamiento de una mascota.
 
-H23. Actualizar el tratamiento de una mascota
+H24. Eliminar registros del historial de tratamientos de una mascota.
 
 **_Pareja 2 (Fernando y Jorge)_**
 
-H16. Edición de solicitud de estancias de guardería
+H16. Edición de solicitud de estancias de guardería.
 
-H17. Confirmar o cancelar una estancia
+H17. Confirmar o cancelar una estancia.
 
-H18. Actualizar los datos de un medicamento
+H18. Actualizar los datos de un medicamento.
 
 **_Pareja 3 (Elena y Juan Carlos)_**
 
-H15. Añadir pruebas médicas al sistema
+H15. Añadir pruebas médicas al sistema.
 
-H20. Actualizar las pruebas médicas
+H20. Actualizar las pruebas médicas.
 
-H25. Solicitar el registro de una nueva mascota
+H25. Solicitar el registro de una nueva mascota.
 
 ***
+NOTA 1: Para el 14 de abril deben estar resueltas las correcciones del sprint 2.
 
-Historias para el 21 de abril. Se deben completar, al menos, 3 HU (una por cada pareja). Es decir, deben de estar implementadas las funcionalidades y perfectamente probadas. También las correcciones del anterior sprint.
+NOTA 2: Para el 21 de abril se deben completar, al menos, 3 HU (una por cada pareja). Deben de estar implementadas las funcionalidades y los tests que las prueban.
