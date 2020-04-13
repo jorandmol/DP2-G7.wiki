@@ -117,19 +117,9 @@ public String initAppointmentEditForm(@PathVariable("appointmentId") final int a
             <div class="form-group has-feedback">
                 <c:choose>
                     <c:when test="${!edit}">
-                        <petclinic:inputField label="Date" name="appointmentDate"/>
-                        <petclinic:inputField label="Description" name="description"/>
-                        <div class="form-group">
-                            <label class="col-sm-2 control-label">Vet</label>
-                            <div class="col-sm-10">
-                                <select name="vet" class="form-control">
-                                    <c:forEach items="${vets}" var="vet">
-                                        <option value="${vet.id}">${vet.firstName}&nbsp;${vet.lastName}</option>
-                                    </c:forEach>
-                                </select>
-                                <c:out value="${vetError}" />
-                            </div>
-                        </div>
+
+                         <!--FORMULARIO PARA AÑADIR APPOINTMENT -->
+
                     </c:when>
                     <c:otherwise>
                         <petclinic:inputField label="Date" name="appointmentDate"/>
@@ -157,17 +147,8 @@ public String initAppointmentEditForm(@PathVariable("appointmentId") final int a
                 </c:choose>
             </div>
 
-            <div class="form-group">
-                <div class="col-sm-offset-2 col-sm-10">
-                    <!-- <input type="hidden" name="petId" value="${appointment.pet.id}"/> -->
-                    <button class="btn btn-default" type="submit">
-                    <c:choose>
-                        <c:when test="${!edit}">New</c:when>
-                        <c:otherwise>Update</c:otherwise>
-                    </c:choose>
-                         Appointment</button>
-                </div>
-            </div>
+             <!--BOTÓN PARA ACTUALIZAR APPOINTMENT -->
+
         </form:form>
     </jsp:body>
 
