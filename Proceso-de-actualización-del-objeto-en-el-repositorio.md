@@ -113,4 +113,33 @@ public String processAppointmentEditForm(@Valid final Appointment appointment, f
 }
 ```
 
+**Ejemplo del servicio para el caso de editar Appointment**
 
+En este método se puede observar una validación a nivel de datos. Restricción: "Un veterinario no puede tener más de 4 citas asignadas en un día". Como podemos visualizar, es necesario una consulta a la BD (llamada al servicio).
+
+*AppointmentService.java*
+
+```
+ @Transactional
+public void editAppointment(final Appointment appointment) throws VeterinarianNotAvailableException {
+    int vetId = appointment.getVet().getId();
+    LocalDate newDate = appointment.getAppointmentDate();
+    if (countAppointmentsByVetAndDay(vetId, newDate) > 3) {
+        throw new VeterinarianNotAvailableException();
+    } else {
+	LocalDate date = LocalDate.now();
+	appointment.setAppointmentDate(newDate);
+	appointment.setAppointmentRequestDate(date);
+        this.appointmentRepository.save(appointment);
+    }
+}
+```
+
+*AppointmentService.java*
+
+```	
+@Transactional
+public int countAppointmentsByVetAndDay(int vetId, LocalDate date) {
+    return this.appointmentRepository.countAppointmentsByVetAndDay(vetId, date);
+}
+```
