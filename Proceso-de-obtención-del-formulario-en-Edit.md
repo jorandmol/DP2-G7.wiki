@@ -75,7 +75,7 @@ public String initAppointmentEditForm(@PathVariable("appointmentId") final int a
 }
 ```
 
-### 3. Añadir los aspectos necesarios a la vista del formulario createOrUpdateObjetoForm.jsp.
+### 3. Añadir los aspectos necesarios a la vista del formulario.
 
 **Ejemplo de vista para el caso de editar Appointment**
 
