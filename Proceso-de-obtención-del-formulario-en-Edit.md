@@ -1,5 +1,4 @@
 ![obtencionForm](https://user-images.githubusercontent.com/56033673/79227095-b0b70a00-7e5f-11ea-971b-f3d5cb72586d.png)
-
 ### 1. Establecer en una vista/menú el botón/enlace que permite la consulta.
 
 **Ejemplo de botón para el caso de editar Appointment**
