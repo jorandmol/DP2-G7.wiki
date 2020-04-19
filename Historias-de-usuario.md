@@ -1,8 +1,9 @@
 **H01. Concertar una cita**
 |Como cliente quiero solicitar citas para mi mascota en un determinado día para acudir a una consulta veterinaria.|
 |-|
-|+ El cliente selecciona una fecha y un veterinario/a disponible y él/ella acude a la clínica con su mascota para ser atendido dicho día.|
-|- El cliente selecciona un veterinario que tiene 6 citas concertadas para ese día, por lo que no puede ser recibido por ese veterinario en esa fecha.|
+|+ El cliente selecciona una fecha en la que su mascota no tiene ninguna cita y un veterinario/a disponible no tiene más de 5 citas, para ser atendidos en la clínica.|
+|- El cliente selecciona una fecha en la que su mascota ya tiene una cita y no puede solicitar la cita.|
+|- El cliente selecciona a un veterinario que tiene 6 citas concertadas para ese día, por lo que no puede ser recibido por ese veterinario en esa fecha.|
 
 **H02. Cancelar una cita**
 |Como cliente quiero poder cancelar citas, hasta dos días antes de la fecha de la visita, que se hayan concertado para mi mascota en un determinado día para no asistir a ellas porque haya surgido un impedimento o ya no sea necesaria.|
