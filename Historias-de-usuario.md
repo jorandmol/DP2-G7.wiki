@@ -9,7 +9,7 @@
 |Como cliente quiero poder cancelar citas, hasta dos días antes de la fecha de la visita, que se hayan concertado para mi mascota en un determinado día para no asistir a ellas porque haya surgido un impedimento o ya no sea necesaria.|
 |-|
 |+ El cliente, antes de los dos días anteriores a la fecha, cancela la cita, por lo que hace saber a la clínica que no va a acudir a la clínica y libera la consulta para otro usuario.|
-|- El cliente intenta cancelar la cita un día antes de que tenga lugar la visita, por lo que no se le permite y debe abonar la factura.|
+|- El cliente intenta cancelar la cita un día antes de que tenga lugar la visita, por lo que no se le permite.|
 
 **H03. Cambiar la fecha de una cita**
 |Como cliente quiero poder cambiar las fechas de mis citas concertadas, hasta dos días antes de la fecha de la visita, para reaccionar a cualquier imprevisto.|
