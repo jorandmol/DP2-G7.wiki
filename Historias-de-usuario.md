@@ -27,7 +27,7 @@
 **H05. Añadir medicamentos al sistema**
 |Como auxiliar de clínica quiero registrar medicamentos en el sistema para que puedan asignarse a los distintos tratamientos que se apliquen.|
 |-|
-|+ El auxiliar de clínica intenta registrar un medicamento con todos los campos rellenos (nombre que no existe en el sistema, código, fecha de vencimiento y descripción) y el sistema permite el registro. La lista de medicamentos se amplia.|
+|+ El auxiliar de clínica intenta registrar un medicamento con todos los campos rellenos (nombre, código que no existe en el sistema, fecha de vencimiento y descripción) y el sistema permite el registro. La lista de medicamentos se amplia.|
 |- El auxiliar de clínica intenta registrar un medicamento con nombre duplicado y el sistema no permite el registro.|
 |- El auxiliar de clínica intenta registrar un medicamento con un código no válido y el sistema no permite el registro.|
 
