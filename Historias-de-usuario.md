@@ -143,15 +143,15 @@
 |- El veterinario introduce una prueba realizada que ya había sido indicada por lo que la actualización no se completa.|
 
 **H23. Actualizar el tratamiento de una mascota**
-|Como veterinario quiero poder editar los datos de un tratamiento para solucionar posibles errores o actualizarlo.|
+|Como veterinario quiero poder editar la información de un tratamiento y que quede constancia de todos los cambios que va sufriendo en un historial de cambios.|
 |-|
-|+ El veterinario añade un nuevo medicamento y la actualización se completa.|
-|- El veterinario añade un medicamento que ya había sido introducido por lo que la actualización no se completa.|
+|+ El veterinario edita un tratamiento y se genera un nuevo registro en el histórico de cambios de dicho tratamiento.|
+|- El veterinario no realiza cambios en el formulario de edición y no se registra entrada en el histórico de cambios.|
 
-**H24. Eliminar registros del historial de tratamientos de una mascota**
-|Como veterinario quiero poder eliminar los tratamientos de una mascota para que no se siga tratando.|
+**H24. Eliminar registros del historial de cambios de tratamientos de una mascota**
+|Como veterinario quiero poder eliminar entradas erróneas del historial de cambios de un tratamiento de una mascota.|
 |-|
-|+ El veterinario consulta el historial y elimina un tratamiento que ya ha sido modificado por lo que desaparece del sistema.|
+|+ El veterinario consulta el tratamiento y su historial de cambios y elimina una entrada de dicho historial.|
 |- El veterinario consulta el historial y trata de eliminar la última entrada por lo que el sistema se lo impide.|
 
 **H25. Solicitar el registro de una nueva mascota**
