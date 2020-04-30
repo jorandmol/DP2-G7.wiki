@@ -108,9 +108,9 @@
 **H17. Confirmar o cancelar una estancia**
 |Como auxiliar de clínica quiero poder confirmar o cancelar una solicitud de estancia de mascota realizada por el cliente para mantener un control de las mascotas que permanecen en las instalaciones.|
 |-|
-|+ El cliente registra una petición de estancia en la clínica para su mascota y el auxiliar confirma la estancia.|
-|+ El cliente registra una petición de estancia en la clínica para su mascota y el auxiliar rechaza la estancia.|
-|- El auxiliar de clínica no cambia el estado de la estancia por lo que se mantiene pendiente.|
+|+ El auxiliar selecciona una estancia con estado pendiente en el listado de estancias y la confirma, apareciendo el nuevo estado en la lista.|
+|+ El auxiliar selecciona una estancia con estado pendiente en el listado de estancias y la rechaza, apareciendo el nuevo estado en la lista.|
+|- El auxiliar de clínica visita la página de edición de estado de una estancia ya confirmada y trata de rechazarla, por lo que aparece un error.|
 
 **H18. Actualizar los datos de un medicamento**
 |Como auxiliar de clínica quiero poder editar los datos de un medicamento para solucionar posibles errores o actualizar dicho objeto.|
