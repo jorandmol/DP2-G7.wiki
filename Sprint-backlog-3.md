@@ -51,10 +51,7 @@ H20. Actualizar las pruebas médicas.
 H25. Solicitar el registro de una nueva mascota.
 
 ## Pruebas de interfaz de usuario
-- Completas: H01, H02, H04, H05, H15.
-- Por hacer: 
-    FerJor: H07, H17
-    EleJua: H, H
+- Completas: H01, H02, H04, H05, H13, H15, H17, AddVisit, H07, H23, H21, H14.
 
 ***
 NOTA 1: Para el 14 de abril deben estar resueltas las correcciones del sprint 2.
