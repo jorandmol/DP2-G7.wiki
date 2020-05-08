@@ -82,7 +82,7 @@
 |Como cliente quiero poder editar los datos de mi perfil de usuario para solucionar posibles errores o actualizarlo.|
 |-|
 |+ El cliente introduce una nueva dirección y la actualización se completa.|
-|- El cliente introduce un nombre de usuario inválido por lo que la actualización no se completa.|
+|- El cliente introduce una contraseña incorrecta por lo que la actualización no se completa.|
 
 **H14. Añadir tratamientos médicos a una mascota**
 |Como veterinario quiero añadir tratamientos médicos a una mascota para curar sus dolencias o problemas de salud.|
