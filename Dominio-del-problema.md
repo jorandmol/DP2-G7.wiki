@@ -18,6 +18,5 @@ Podemos hablar, por tanto, de cinco [subsistemas](https://github.com/jorandmol/D
 
 - [Gestión](https://github.com/jorandmol/DP2-G7/wiki/Subsistema-de-gesti%C3%B3n).
 - [Usuarios](https://github.com/jorandmol/DP2-G7/wiki/Subsistema-de-usuarios).
-- [Facturación](https://github.com/jorandmol/DP2-G7/wiki/Subsistema-de-facturaci%C3%B3n).
 - [Clientes](https://github.com/jorandmol/DP2-G7/wiki/Subsistema-de-clientes).
 - [Veterinarios](https://github.com/jorandmol/DP2-G7/wiki/Subsistema-de-veterinarios).
