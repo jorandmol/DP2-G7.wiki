@@ -14,7 +14,7 @@ Los veterinarios registran las visitas de las mascotas y les asignan tratamiento
 
 Por último, los usuarios de la clínica, que son los propietarios de las mascotas. Estos tienen la posibilidad de pedir citas para una visita veterinaria y reservar una estancia para sus mascotas en la residencia de animales.
 
-Podemos hablar, por tanto, de cinco [subsistemas](https://github.com/jorandmol/DP2-G7/wiki/Subsistemas):
+Podemos hablar, por tanto, de cuatro [subsistemas](https://github.com/jorandmol/DP2-G7/wiki/Subsistemas):
 
 - [Gestión](https://github.com/jorandmol/DP2-G7/wiki/Subsistema-de-gesti%C3%B3n).
 - [Usuarios](https://github.com/jorandmol/DP2-G7/wiki/Subsistema-de-usuarios).
