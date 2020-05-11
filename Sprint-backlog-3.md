@@ -48,6 +48,8 @@ H15. Añadir pruebas médicas al sistema.
 
 H20. Actualizar las pruebas médicas.
 
+H21. Aceptar o rechazar un registro de mascota
+
 H25. Solicitar el registro de una nueva mascota.
 
 ## Pruebas de interfaz de usuario
