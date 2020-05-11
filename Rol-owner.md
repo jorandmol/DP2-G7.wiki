@@ -6,5 +6,5 @@ Este rol limita a los usuarios a realizar las siguientes acciones:
 
 - Añadir, editar y eliminar solicitudes de estancia.
 - Añadir, editar y eliminar citas.
-- Solicitar registro de mascota, así como editarla y eliminarla.
+- Solicitar registro de mascota, así como editarla y darle de baja.
 - Editar su perfil de usuario.
