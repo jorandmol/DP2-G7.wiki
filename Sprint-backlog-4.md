@@ -1,4 +1,4 @@
-H15. Añadir pruebas médicas al sistema
+H26. Dar de baja a una mascota
 
 H19. Actualizar los tipos de mascota
 
