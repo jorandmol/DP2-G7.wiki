@@ -42,6 +42,8 @@ H17. Confirmar o cancelar una estancia.
 
 H18. Actualizar los datos de un medicamento.
 
+H27. Buscar mascotas para adoptar
+
 **_Pareja 3 (Elena y Juan Carlos)_**
 
 H15. Añadir pruebas médicas al sistema.
