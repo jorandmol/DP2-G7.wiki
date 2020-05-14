@@ -165,3 +165,15 @@
 |-|
 |+ El cliente trata de dar de baja a una mascota que ya estaba aceptada por el sistema, por lo que deja de aparecer en la aplicación.|
 |- El cliente trata de dar de baja a una mascota que todavía no había sido aceptada en la clínica por lo que no se permite la baja.|
+
+**H27. Buscar mascotas para adoptar**
+|Como cliente quiero buscar animales sin dueño para adoptarlos y darles una vida mejor.|
+|-|
+|+ El cliente selecciona el tipo, tamaño y género de un animal y se devuelve un listado de varios animales para adoptarlos, con foto y descripción.|
+|-|
+
+**H29. Añadir una visita**
+|Como veterinario quiero registrar la visita que tiene lugar tras pedir una cita en la que se incluye una descripción del encuentro y se añaden las pruebas médicas aplicadas a la mascota para que la clínica y el dueño tengan información sobre ella.|
+|-|
+|+ El veterinario introduce una descripción y las pruebas médicas aplicadas (si hubieran) y la visita se registra para el día de la cita.|
+|- El veterinario introduce las pruebas médicas aplicadas, pero no una descripción, por lo que la visita no se registra.|
