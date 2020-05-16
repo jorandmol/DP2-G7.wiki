@@ -55,7 +55,7 @@ H21. Aceptar o rechazar un registro de mascota
 H25. Solicitar el registro de una nueva mascota.
 
 ## Pruebas de interfaz de usuario
-- Completas: H01, H02, H04, H05, H13, H15, H17, AddVisit, H07, H23, H21, H14.
+- Completas: H01, H02, H04, H05, H13, H15, H17, H29, H07, H23, H21, H14.
 
 ***
 NOTA 1: Para el 14 de abril deben estar resueltas las correcciones del sprint 2.
