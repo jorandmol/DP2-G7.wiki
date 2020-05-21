@@ -20,7 +20,7 @@ donde P es el programa que se está probando, T es la suite de tests, K el núme
 
 Según esto, hay un paso previo necesario que se deduce como un requisito fundamental para que los datos que se obtengan de las pruebas de mutación sean datos de peso. Si nuestros tests unitarios son escasos y el porcentaje de cobertura del código a probar es bajo, es muy probable que los datos reportados por estas pruebas sean poco fiables, por buenos que pudieran ser.
 
-Por lo tanto, tras conseguir implemetar una suite suficiente que cubra el código a poner a prueba, se podrán llevar a cabo las pruebas de mutación.
+Por lo tanto, tras conseguir implementar una suite suficiente que cubra el código a poner a prueba, se podrán llevar a cabo las pruebas de mutación.
 
 ## Tipos de mutaciones
 
@@ -28,7 +28,14 @@ A continuación, se presentan las mutaciones más habituales que se producen en 
 
 | Operador | Descripción |
 | -------- | ----------- |
-| Hola mundo | Hola mundo |
+| UOI | Inserción de operador unario. Por ejemplo, cambiar un signo + por un signo - |
+| SDL | Eliminación de una sentencia. Por ejemplo, eliminar una variable |
+| RSR | Sustitución de la instrucción de return |
+| ROR | Sustitución de un operador relacional. Por ejemplo cambiar la condición de un if |
+| CRP | Sustitución del valor de una constante |
+| AOR | Sustitución de un operador aritmético |
+| ACR | Sustitución de una referencia variable a un array por una constante |
+| ABS | Sustitución de una variable por un valor absoluto |
 
 ## Implementación de pruebas de mutación en el proyecto
 
