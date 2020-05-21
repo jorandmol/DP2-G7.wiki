@@ -1,0 +1,27 @@
+## ¿En qué consisten las pruebas me mutación?
+
+Las pruebas de mutación no están enfocadas a probar la calidad del software desarrollado. Dicho de otra manera, no persiguen medir la calidad de la implementación de las diferentes funcionalidades que se integran en el proyecto, sino en testear la calidad de nuestra pruebas unitarias: ¿cómo de buenos son nuestros test unitarios? ¿realizamos los asertos correctos? ¿son frágiles ante los cambios en el código?
+
+Evidentemente, como la gran mayoría de pruebas de código, las pruebas de mutación también ayudan a detectar fallos y errores de manera indirecta, lo que implicará una refactorización del código fuente en etapas tempranas del ciclo de desarrollo y supondrá un importante ahorro de costes a medio y largo plazo.
+
+Poder tener una respuesta segura acerca de la fiabilidad de las pruebas unitarias de un proyecto nos permite contar con la certeza de cómo de robusta es nuestra suite de tests.
+
+Para poder alcanzar esta meta, las pruebas de mutación se presentan como el resultado de la creación de variantes del código fuente original. Se realizan modificaciones en nuestro código, las cuales se llaman **mutaciones**, y se comprueba si el test unitario que prueba dicha parte del código continúa pasando satisfactoriamente o, sin embargo, se rompe y falla.
+
+Es curioso que el objetivo primordial de las pruebas de mutación sea romper los tests que anteriormente se han implementado y probado minuciosamente, tratando de que pasen satisfactoriamente. Cuanto mayor sea el impacto de las mutaciones, mucho mejor en términos de fiabilidad de la suite de tests.
+
+Signo de que los tests son robustos, y de que realmente están probando que la implementación cuenta con una buena cobertura de pruebas de calidad, es que los tests se rompan con estas modificaciones. Cuando esto ocurre se dice que el mutante ha muerto. En caso contrario, el mutante queda vivo.
+
+En concreto, la calidad de la suite de tests se mide mediante el **_"mutation score"_** que viene dado por la expresión
+
+`MS(P,T) = K / (M-E)`
+
+donde P es el programa que se está probando, T es la suite de tests, K el número de mutantes muertos, M el número total de mutantes y E es el número de mutantes funcionalmente equivalentes.
+
+Según esto, hay un paso previo necesario que se deduce como un requisito fundamental para que los datos que se obtengan de las pruebas de mutación sean datos de peso. Si nuestros tests unitarios son escasos y el porcentaje de cobertura del código a probar es bajo, es muy probable que los datos reportados por estas pruebas sean poco fiables, por buenos que pudieran ser.
+
+Por lo tanto, tras conseguir implemetar una suite suficiente que cubra el código a poner a prueba, se podrán llevar a cabo las pruebas de mutación.
+
+## Implementación de las pruebas de mutación en nuestro proyecto
+
+En primer lugar
