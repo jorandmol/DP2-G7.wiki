@@ -1,4 +1,4 @@
-## ¿En qué consisten las pruebas me mutación?
+## ¿En qué consisten las pruebas de mutación?
 
 Las pruebas de mutación no están enfocadas a probar la calidad del software desarrollado. Dicho de otra manera, no persiguen medir la calidad de la implementación de las diferentes funcionalidades que se integran en el proyecto, sino en testear la calidad de nuestra pruebas unitarias: ¿cómo de buenos son nuestros test unitarios? ¿realizamos los asertos correctos? ¿son frágiles ante los cambios en el código?
 
@@ -22,6 +22,14 @@ Según esto, hay un paso previo necesario que se deduce como un requisito fundam
 
 Por lo tanto, tras conseguir implemetar una suite suficiente que cubra el código a poner a prueba, se podrán llevar a cabo las pruebas de mutación.
 
-## Implementación de las pruebas de mutación en nuestro proyecto
+## Tipos de mutaciones
 
-En primer lugar
+A continuación, se presentan las mutaciones más habituales que se producen en el código, las cuales quedan identificadas por un operador, y una breve descripción de en qué consistente.
+
+| Operador | Descripción |
+| -------- | ----------- |
+| Hola mundo | Hola mundo |
+
+## Implementación de pruebas de mutación en el proyecto
+
+Con la idea expuesta anteriormente,
