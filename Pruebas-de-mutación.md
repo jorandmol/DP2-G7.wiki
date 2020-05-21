@@ -73,3 +73,7 @@ Siguiendo las instrucciones de la [documentación de PIT](https://pitest.org/qui
   </plugin>
 <plugins>
 ```
+De esta manera, se despliegan los tests de mutación correspondientes a las clases `StayService.java`, `StayController.java`, `AppointmentService.java` y `AppointmentController.java`. Estas serán las cuatro clases del proyecto que van a experimentar mutaciones. Se les aplicarán los tests unitarios correspondientes a las clases `StayServiceTests.java`, `StayControllerTests.java`, `AppointmentServiceTests.java` y `AppointmentControllerTests.java` respectivamente.
+
+**Integración con JUnit 5**
+Para que la integración con el plugin de PIT sea correcto y funcione bien con la versión JUnit 5 que se utiliza en el proyecto, es necesario contar con la dependencia `pitest-junit5-plugin` que también se especifica en el archivo `pom.xml`, la cual da soporte a PIT con las tests unitarios del proyecto.
