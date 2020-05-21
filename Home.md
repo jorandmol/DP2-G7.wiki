@@ -15,6 +15,6 @@
 - [Delete Feature](https://github.com/jorandmol/DP2-G7/wiki/Delete-Feature)
 
 ## Propuestas A+
-- [Pruebas de mutación]()
+- [Pruebas de mutación](https://github.com/jorandmol/DP2-G7/wiki/Pruebas-de-mutaci%C3%B3n)
 - [Integración con Cucumber]()
 - [Feeders en Gatling]()
