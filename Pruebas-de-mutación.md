@@ -85,4 +85,32 @@ Una vez que se ha configurado el archivo `pom.xml` se pueden ejecutar las prueba
 ```
 Esto comenzará con la generación de mutantes y la ejecución de los correspondientes tests unitarios en un segundo plano.
 
-## 
+Tras finalizar la ejecución, la traza de la consola nos arroja un reporte breve de las pruebas realizadas:
+
+```
+================================================================================
+- Statistics
+================================================================================
+>> Generated 156 mutations Killed 121 (78%)
+>> Ran 267 tests (1.71 tests per mutation)
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  01:00 min
+[INFO] Finished at: 2020-05-21T19:00:28+02:00
+[INFO] ------------------------------------------------------------------------
+```
+Se han generado 156 mutaciones, de las cuales 121 han muerto (78%) y se han ejecutado un total de 267 tests. Es un porcentaje bastante alto, cercano al 80%, por lo que se puede concluir que la calidad de los tests unitarios de estos servicios es bastante buena.
+
+## Resultados obtenidos
+
+Para este caso, se han realizado los tests de mutación para los servicios de Stay y Appointment con la siguiente cobertura de tests unitarios:
+
+- `StayService.java`: 100%
+- `StayController.java`: 96.3%
+- `AppointmentService.java`: 82.4%
+- `AppointmentController.java`: 92.6%
+
+Como se puede observar, la cobertura es muy alta, en todos los casos superior al 80%, por lo que los resultados que se obtengan de las pruebas de mutación serán consistentes.
+
+PIT genera también unos reportes técnicos detallados de cada una de las pruebas realizadas y del porcentaje de mutantes muertos y mutantes vivos. Estos informes se generan en HTML en el directorio `target/pit-reports`.
