@@ -113,4 +113,17 @@ Para este caso, se han realizado los tests de mutación para los servicios de St
 
 Como se puede observar, la cobertura es muy alta, en todos los casos superior al 80%, por lo que los resultados que se obtengan de las pruebas de mutación serán consistentes.
 
-PIT genera también unos reportes técnicos detallados de cada una de las pruebas realizadas y del porcentaje de mutantes muertos y mutantes vivos. Estos informes se generan en HTML en el directorio `target/pit-reports`.
+PIT genera también unos reportes técnicos detallados de cada una de las pruebas realizadas y del porcentaje de mutantes muertos y mutantes vivos, una vez que finalizado con la ejecución. Estos informes se generan en HTML en el directorio `target/pit-reports`.
+
+![pit-report-main](https://user-images.githubusercontent.com/18377908/82585905-0e452180-9b97-11ea-8608-c3cdb5b2c349.jpg)
+
+Esta es la vista principal del informe correspondiente al caso de ejemplo que se está siguiendo. Desde aquí se puede navegar a los diferentes paquetes y a las clases que se han probado. En cada una de ellas se tiene un detalle de la cobertura de los test de mutación y del resultado obtenido en cada uno de los test.
+
+Con KILLED se indica que se ha matado al mutando, es decir, el test unitario ha fallado y se contabiliza como éxito.
+
+![pit-report-trace](https://user-images.githubusercontent.com/18377908/82586149-68de7d80-9b97-11ea-80a1-bed81a35987c.jpg)
+
+Esto también es muy útil para ver dónde hay posibles fallos y qué puede mejorarse, qué tests unitarios pueden faltar por implementar o qué otros son redundantes o poco efectivos.
+
+## Conclusión
+
