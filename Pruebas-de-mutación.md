@@ -45,32 +45,31 @@ Para ello, en el proyecto se ha utilizado [PIT](https://pitest.org/) como herram
 Siguiendo las instrucciones de la [documentación de PIT](https://pitest.org/quickstart/maven/) para integrar este plugin en el proyecto, se debe especificar la configuración de las pruebas en el archivo `pom.xml`
 ```
 <plugins>
-        	<!-- PIT Mutation Testing -->
-        	<plugin>
-			    <groupId>org.pitest</groupId>
-			    <artifactId>pitest-maven</artifactId>
-			    <version>1.5.2</version>
-			    <dependencies>
-          			<dependency>
-			            <groupId>org.pitest</groupId>
-			            <artifactId>pitest-junit5-plugin</artifactId>
-			            <version>0.12</version>
-          			</dependency>
-       			</dependencies>
-			    <configuration>
-			    	<targetClasses>
-			    		<param>org.springframework.samples.petclinic.service.StayService</param>
-			    		<param>org.springframework.samples.petclinic.web.StayController</param>
-			    		<param>org.springframework.samples.petclinic.service.AppointmentService</param>
-			    		<param>org.springframework.samples.petclinic.web.AppointmentController</param>
-			    	</targetClasses>
-			    	<targetTests>
-			    		<param>org.springframework.samples.petclinic.service.StayServiceTests</param>
-			    		<param>org.springframework.samples.petclinic.web.StayControllerTests</param>
-			    		<param>org.springframework.samples.petclinic.service.AppointmentServiceTests</param>
-			    		<param>org.springframework.samples.petclinic.web.AppointmentControllerTests</param>
-			    	</targetTests>
-			    </configuration>
- 			</plugin>
+  <plugin>
+    <groupId>org.pitest</groupId>
+    <artifactId>pitest-maven</artifactId>
+    <version>1.5.2</version>
+    <dependencies>
+      <dependency>
+        <groupId>org.pitest</groupId>
+	<artifactId>pitest-junit5-plugin</artifactId>
+	<version>0.12</version>
+      </dependency>
+    </dependencies>
+    <configuration>
+      <targetClasses>
+        <param>org.springframework.samples.petclinic.service.StayService</param>
+        <param>org.springframework.samples.petclinic.web.StayController</param>
+        <param>org.springframework.samples.petclinic.service.AppointmentService</param>
+        <param>org.springframework.samples.petclinic.web.AppointmentController</param>
+      </targetClasses>
+      <targetTests>
+        <param>org.springframework.samples.petclinic.service.StayServiceTests</param>
+	<param>org.springframework.samples.petclinic.web.StayControllerTests</param> 
+        <param>org.springframework.samples.petclinic.service.AppointmentServiceTests</param>
+        <param>org.springframework.samples.petclinic.web.AppointmentControllerTests</param>
+      </targetTests>
+    </configuration>
+  </plugin>
 <plugins>
 ```
