@@ -13,3 +13,8 @@
 - [Show Feature](https://github.com/jorandmol/DP2-G7/wiki/Show-Feature)
 - [Edit Feature](https://github.com/jorandmol/DP2-G7/wiki/Edit-Feature)
 - [Delete Feature](https://github.com/jorandmol/DP2-G7/wiki/Delete-Feature)
+
+## Propuestas A+
+- [Pruebas de mutación]()
+- [Integración con Cucumber]()
+- [Feeders en Gatling]()
