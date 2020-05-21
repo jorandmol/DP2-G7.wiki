@@ -39,4 +39,13 @@ A continuación, se presentan las mutaciones más habituales que se producen en 
 
 ## Implementación de pruebas de mutación en el proyecto
 
-Con la idea expuesta anteriormente,
+Con las ideas expuestas anteriormente, se puede llegar a la conclusión de que la implementación de este tipo de pruebas no pasa por una labor manual, ya que los cambios requeridos (el número de mutaciones) deben ser muy grandes para poder obtener un resultado de evaluación fiable.
+
+Por esta razón se hace necesario el uso de alguna herramienta que automatice los tests de mutación y que sea capaz de generar un gran volumen de mutantes del código fuente y lanzar, para cada uno de ellos, los tests unitarios.
+
+Para ello, en el proyecto se ha utilizado [PIT](https://pitest.org/) como herramienta para crear y ejecutar las pruebas de mutación.
+
+Siguiendo las instrucciones de la [documentación de PIT](https://pitest.org/quickstart/maven/) para integrar este plugin en el proyecto, se debe especificar la configuración de las pruebas en el archivo `pom.xml`
+``
+hola mund
+``
