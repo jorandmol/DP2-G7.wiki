@@ -46,6 +46,6 @@ Por esta razón se hace necesario el uso de alguna herramienta que automatice lo
 Para ello, en el proyecto se ha utilizado [PIT](https://pitest.org/) como herramienta para crear y ejecutar las pruebas de mutación.
 
 Siguiendo las instrucciones de la [documentación de PIT](https://pitest.org/quickstart/maven/) para integrar este plugin en el proyecto, se debe especificar la configuración de las pruebas en el archivo `pom.xml`
-``
+```
 hola mund
-``
+```
