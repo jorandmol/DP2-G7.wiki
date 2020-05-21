@@ -12,11 +12,8 @@ Es curioso que el objetivo primordial de las pruebas de mutación sea romper los
 
 Signo de que los tests son robustos, y de que realmente están probando que la implementación cuenta con una buena cobertura de pruebas de calidad, es que los tests se rompan con estas modificaciones. Cuando esto ocurre se dice que el mutante ha muerto. En caso contrario, el mutante queda vivo.
 
-En concreto, la calidad de la suite de tests se mide mediante el **_"mutation score"_** que viene dado por la expresión
-
-`MS(P,T) = K / (M-E)`
-
-donde P es el programa que se está probando, T es la suite de tests, K el número de mutantes muertos, M el número total de mutantes y E es el número de mutantes funcionalmente equivalentes.
+En concreto, la calidad de la suite de tests se mide mediante el **_"mutation score"_** que viene dado por la expresión 
+`MS(P,T) = K / (M-E)` donde P es el programa que se está probando, T es la suite de tests, K el número de mutantes muertos, M el número total de mutantes y E es el número de mutantes funcionalmente equivalentes.
 
 Según esto, hay un paso previo necesario que se deduce como un requisito fundamental para que los datos que se obtengan de las pruebas de mutación sean datos de peso. Si nuestros tests unitarios son escasos y el porcentaje de cobertura del código a probar es bajo, es muy probable que los datos reportados por estas pruebas sean poco fiables, por buenos que pudieran ser.
 
@@ -47,5 +44,33 @@ Para ello, en el proyecto se ha utilizado [PIT](https://pitest.org/) como herram
 
 Siguiendo las instrucciones de la [documentación de PIT](https://pitest.org/quickstart/maven/) para integrar este plugin en el proyecto, se debe especificar la configuración de las pruebas en el archivo `pom.xml`
 ```
-hola mund
+<plugins>
+        	<!-- PIT Mutation Testing -->
+        	<plugin>
+			    <groupId>org.pitest</groupId>
+			    <artifactId>pitest-maven</artifactId>
+			    <version>1.5.2</version>
+			    <dependencies>
+          			<dependency>
+			            <groupId>org.pitest</groupId>
+			            <artifactId>pitest-junit5-plugin</artifactId>
+			            <version>0.12</version>
+          			</dependency>
+       			</dependencies>
+			    <configuration>
+			    	<targetClasses>
+			    		<param>org.springframework.samples.petclinic.service.StayService</param>
+			    		<param>org.springframework.samples.petclinic.web.StayController</param>
+			    		<param>org.springframework.samples.petclinic.service.AppointmentService</param>
+			    		<param>org.springframework.samples.petclinic.web.AppointmentController</param>
+			    	</targetClasses>
+			    	<targetTests>
+			    		<param>org.springframework.samples.petclinic.service.StayServiceTests</param>
+			    		<param>org.springframework.samples.petclinic.web.StayControllerTests</param>
+			    		<param>org.springframework.samples.petclinic.service.AppointmentServiceTests</param>
+			    		<param>org.springframework.samples.petclinic.web.AppointmentControllerTests</param>
+			    	</targetTests>
+			    </configuration>
+ 			</plugin>
+<plugins>
 ```
