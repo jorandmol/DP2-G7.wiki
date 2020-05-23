@@ -134,7 +134,7 @@
 |Como auxiliar de clínica quiero poder aceptar o rechazar una solicitud de registro de mascota que ha realizado un cliente para poder controlar el número de mascotas con acceso a la clínica.|
 |-|
 |+ El auxiliar de clínica acepta la solicitud del registro de mascota y se ingresa como válida en el sistema.|
-|- El auxiliar de clínica acepta una solicitud del registro de una mascota que ya ha ingresado anteriormente, produciendo un error.|
+|- El auxiliar de clínica rechaza una solicitud del registro de una mascota pero no ingresa justificación, produciendo un error.|
 
 **H22. Actualizar los datos de una visita**
 |Como veterinario quiero poder editar los datos de una visita para solucionar posibles errores o actualizarla.|
