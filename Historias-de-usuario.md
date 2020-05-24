@@ -171,7 +171,7 @@
 |+ El cliente selecciona el tipo, tamaño y género de un animal y se devuelve un listado de varios animales para adoptarlos, con foto y descripción.|
 |-|
 
-**H28. Añadir una visita**
+**H29. Añadir una visita**
 |Como veterinario quiero registrar la visita que tiene lugar tras pedir una cita en la que se incluye una descripción del encuentro y se añaden las pruebas médicas aplicadas a la mascota para que la clínica y el dueño tengan información sobre ella.|
 |-|
 |+ El veterinario introduce una descripción y las pruebas médicas aplicadas (si hubieran) y la visita se registra para el día de la cita.|
