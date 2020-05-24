@@ -43,7 +43,6 @@
 |-|
 |+ El cliente solicita un periodo de tiempo futuro y disponible y se registra la petición de guardería.|
 |- El cliente solicita un periodo de tiempo futuro, pero no disponible, y el sistema rechaza la petición de guardería.|
-|- El cliente solicita una estancia en la que se ha alcanzado la capacidad máxima de la guardería y el sistema rechaza la petición.|
 
 **H08. Cancelación de solicitud de estancias de guardería**
 |Como cliente quiero poder cancelar las estancias de guardería de mis mascotas para notificar que no se van a realizar las reservas.|
