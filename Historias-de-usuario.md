@@ -139,7 +139,7 @@
 |Como veterinario quiero poder editar los datos de una visita para solucionar posibles errores o actualizarla.|
 |-|
 |+ El veterinario indica una nueva descripción de la visita y la actualización se completa.|
-|- El veterinario introduce una prueba realizada que ya había sido indicada por lo que la actualización no se completa.|
+|- El veterinario edita las pruebas médicas aplicadas, pero elimina la descripción, por lo que la visita no se actualiza.|
 
 **H23. Actualizar el tratamiento de una mascota**
 |Como veterinario quiero poder editar la información de un tratamiento y que quede constancia de todos los cambios que va sufriendo en un historial de cambios.|
